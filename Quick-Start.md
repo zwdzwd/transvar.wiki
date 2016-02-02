@@ -2,7 +2,7 @@ Here we show how one can use TransVar on human hg19 (GRCh37).
 ```bash
 # set up databases
 transvar config --download_anno --refversion hg19
-# in case, if you don't have a reference
+# in case you don't have a reference
 transvar config --download_ref --refversion hg19
 # in case you do have a reference to link
 transvar config -k reference -v [path_to_hg19.fa] --refversion hg19

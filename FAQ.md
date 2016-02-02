@@ -1,8 +1,7 @@
 ## How to use VCF as input?
 
 TransVar can take VCF as input when annotating from genomic level.
-```
-#!bash
+```bash
 transvar ganno --vcf ALL.wgs.phase1_release_v3.20101123.snps_indel_sv.sites.vcf.gz --ccds
 # or
 transvar ganno --vcf demo.1kg.vcf --ccds
@@ -12,8 +11,7 @@ transvar ganno --vcf demo.1kg.vcf --ccds
 
 TransVar performs local alignment to allow long haplotype to be decomposed into multiple mutations.
 
-```
-#!bash
+```bash
 $ transvar ganno --ccds -i 'chr20:g.645097_645111delinsGTGCGATACCCAGGAG' --haplotype
 ```
 leads to 2 snv and one insertion

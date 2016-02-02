@@ -9,8 +9,8 @@ Latest release is available [here](https://github.com/zwdzwd/transvar/releases/l
 For all previous versions, see [here](https://github.com/zwdzwd/transvar/releases).
 
 ### Other old stable releases
- + stable 2.0.x version [v2.0.12.20150626](https://github.com/zwdzwd/transvar/releases/tag/v2.0.12.20150626.zip)
- + stable 1.x version [v1.40](https://github.com/zwdzwd/transvar/releases/tag/v1.40.zip)
+ + stable 2.0.x version [v2.0.12.20150626](https://github.com/zwdzwd/transvar/archive/v2.0.12.20150626.zip)
+ + stable 1.x version [v1.40](https://github.com/zwdzwd/transvar/archive/v1.40.zip)
 
 ## Install
 

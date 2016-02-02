@@ -1,21 +1,21 @@
 TransVar User Guide
 ===================
 
-## [[Download and Install]]
+### [[Download and Install]]
 
-## [[Quick Start]]
+### [[Quick Start]]
 
-## [[Setup and customize TransVar]]
+### [[Setup and customize TransVar]]
 
-## [[Annotation From Protein Level]]
+### [[Annotation From Protein Level]]
 
-## [[Annotation From cDNA Level]]
+### [[Annotation From cDNA Level]]
 
-## [[Annotation From Genomic Level]]
+### [[Annotation From Genomic Level]]
 
-## [[FAQ]]
+### [[FAQ]]
 
-## [[News and Features]]
+### [[News and Features]]
 
 ## Bug report and feature request
 

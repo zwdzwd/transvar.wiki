@@ -6,7 +6,10 @@ transvar config --download_anno --refversion hg19
 transvar config --download_ref --refversion hg19
 # in case you do have a reference to link
 transvar config -k reference -v [path_to_hg19.fa] --refversion hg19
+```
 
+Test an input:
+```bash
 $ transvar panno -i 'PIK3CA:p.E545K' --ucsc --ccds
 ```
 outputs show two hits from the two databases, i.e., UCSC and CCDS.

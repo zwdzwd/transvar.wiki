@@ -156,3 +156,105 @@ AASS:p.I355Mfs*10	CCDS5783 (protein_coding)	AASS	-
    .121753753_121753754insAC/c.1063_1064insTG;source=CCDS
 ```
 
+
+## Search alternative codon identifiers
+
+An identifier is regarded as an alternative if the underlying codon overlap with the one from the original identifier.
+Example: to search alternative identifiers of CDKN2A.p.58 (without knowing reference allele),
+```bash
+$ transvar codonsearch --ccds -i CDKN2A:p.58
+```
+```
+#!text
+origin_id	alt_id	chrm	codon1
+   codon2	transcripts_choice
+CDKN2A:p.58	CDKN2A.p.73	chr9	21971184-21971185-21971186
+   21971182-21971183-21971184	CCDS6510[CCDS]/CCDS6511[CCDS],CCDS56565[CCDS]/CCDS6511[CCDS]
+CDKN2A:p.58	CDKN2A.p.72	chr9	21971184-21971185-21971186
+   21971185-21971186-21971187	CCDS6510[CCDS]/CCDS6511[CCDS],CCDS56565[CCDS]/CCDS6511[CCDS]
+```
+The pair of transcript id listed corresponds to the transcripts based on which, the original and alternative identifiers are defined. Multiple pairs of transcript definitions are appended following a `,`.
+
+Example: to search alternative identifiers of DHODH:G152R (knowing reference allele `G`, alternative allele here will be ignored),
+```bash
+$ transvar codonsearch -i DHODH:G152R --refseq
+```
+outputs
+```text
+origin_id	alt_id	chrm	codon1
+   codon2	transcripts_choice
+DHODH:G152R	DHODH.p.G16	chr16	72050942-72050943-72050944
+   72050942-72050943-72050944	NM_001361[RefSeq]/XM_005255828[RefSeq]
+DHODH:G152R	DHODH.p.G9	chr16	72050942-72050943-72050944
+   72050942-72050943-72050944	NM_001361[RefSeq]/XM_005255829[RefSeq]
+DHODH:G152R	DHODH.p.G124	chr16	72050942-72050943-72050944
+   72050942-72050943-72050944	NM_001361[RefSeq]/XM_005255827[RefSeq]
+```
+TransVar outputs genomic positions of codons based on original transcript (4th column in the output) and alternative transcript (5th column in the output). The potential transcript usages are also appended.
+
+Example: to run `transvar codonsearch` to **batch process** a list of mutation identifiers.
+```bash
+$ transvar codonsearch -l example/input_table2 --ccds -m 1 -o 1
+```
+Example input table
+```
+#!text
+CDKN2A.p61
+CDKN2A.p69
+CDKN2A.p69
+ERBB2.p755
+ERBB2.p755
+```
+outputs
+```text
+origin_id	alt_id	chrm	codon1
+   codon2	transcripts_choice
+CDKN2A:p.61	CDKN2A.p.76	chr9	21971175-21971176-21971177
+   21971173-21971174-21971175	CCDS6510[CCDS]/CCDS6511[CCDS],CCDS56565[CCDS]/CCDS6511[CCDS]
+CDKN2A:p.61	CDKN2A.p.75	chr9	21971175-21971176-21971177
+   21971176-21971177-21971178	CCDS6510[CCDS]/CCDS6511[CCDS],CCDS56565[CCDS]/CCDS6511[CCDS]
+CDKN2A:p.69	CDKN2A.p.54	chr9	21971194-21971195-21971196
+   21971196-21971197-21971198	CCDS6511[CCDS]/CCDS6510[CCDS],CCDS6511[CCDS]/CCDS56565[CCDS]
+CDKN2A:p.69	CDKN2A.p.55	chr9	21971194-21971195-21971196
+   21971193-21971194-21971195	CCDS6511[CCDS]/CCDS6510[CCDS],CCDS6511[CCDS]/CCDS56565[CCDS]
+CDKN2A:p.69	CDKN2A.p.83	chr9	21971151-21971152-21971153
+   21971152-21971153-21971154	CCDS6510[CCDS]/CCDS6511[CCDS],CCDS56565[CCDS]/CCDS6511[CCDS]
+CDKN2A:p.69	CDKN2A.p.84	chr9	21971151-21971152-21971153
+   21971149-21971150-21971151	CCDS6510[CCDS]/CCDS6511[CCDS],CCDS56565[CCDS]/CCDS6511[CCDS]
+ERBB2:p.755	ERBB2.p.785	chr17	37881024-37881025-37881026
+   37881024-37881025-37881026	CCDS45667[CCDS]/CCDS32642[CCDS]
+ERBB2:p.755	ERBB2.p.725	chr17	37880219-37880220-37880221
+   37880219-37880220-37880221	CCDS32642[CCDS]/CCDS45667[CCDS]
+```
+The third column indicates the potential transcript usage for the alternative identifier. Each transcript usage is denoted by <listing transcript>/<actual transcript>. Different potential choices are separated by ','.
+
+## Infer potential codon identity
+
+Example: to check if MET.p1010 and MET.p992 may be refering to one mutation due to different usage of transcripts,
+```bash
+$ transvar codonsearch --refseq -i MET:p.1010
+```
+gives
+```text
+origin_id	alt_id	chrm	codon1
+   codon2	transcripts_choice
+MET:p.1010	MET.p.562	chr7	116411989-116411990-116411991
+   116411989-116411990-116411991	NM_001127500[RefSeq]/XM_005250354[RefSeq]
+MET:p.1010	MET.p.1029	chr7	116411989-116411990-116411991
+   116411989-116411990-116411991	NM_001127500[RefSeq]/XM_005250353[RefSeq]
+MET:p.1010	MET.p.973	chr7	116411932-116411933-116411934
+   116411932-116411933-116411934	XM_005250353[RefSeq]/NM_000245[RefSeq]
+MET:p.1010	MET.p.580	chr7	116412043-116414935-116414936
+   116412043-116414935-116414936	NM_000245[RefSeq]/XM_005250354[RefSeq]
+MET:p.1010	MET.p.991	chr7	116411932-116411933-116411934
+   116411932-116411933-116411934	XM_005250353[RefSeq]/NM_001127500[RefSeq]
+MET:p.1010	MET.p.543	chr7	116411932-116411933-116411934
+   116411932-116411933-116411934	XM_005250353[RefSeq]/XM_005250354[RefSeq]
+MET:p.1010	MET.p.1028	chr7	116412043-116414935-116414936
+   116412043-116414935-116414936	NM_000245[RefSeq]/NM_001127500[RefSeq]
+MET:p.1010	MET.p.992	chr7	116411989-116411990-116411991
+   116411989-116411990-116411991	NM_001127500[RefSeq]/NM_000245[RefSeq]
+MET:p.1010	MET.p.1047	chr7	116412043-116414935-116414936
+   116412043-116414935-116414936	NM_000245[RefSeq]/XM_005250353[RefSeq]
+```
+Since MET.p.992 is in the list, the two identifiers might be due to the same genomic mutation.

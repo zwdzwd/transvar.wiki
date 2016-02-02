@@ -83,3 +83,76 @@ ACSL4:p.R133R	CCDS14548 (protein_coding)	ACSL4	-
    ;source=CCDS
 ```
 In those cases, TransVar prioritizes all the candidate base changes by minimizing the edit distance between the reference codon sequence and the target codon sequence. One of the optimal base changes is arbitrarily chosen as the default and all the candidates are included in the appended `CddMuts` entry.
+
+## Insertion
+
+```bash
+$ transvar panno --ccds -i 'AATK:p.P1331_A1332insTP'
+```
+```text
+AATK:p.P1331_A1332insTP	CCDS45807 (protein_coding)	AATK	-
+   chr17:g.(79093267ins6)/c.(3997_3991ins6)/p.T1330_P1331dupTP	cds_in_exon_13
+   left_align_protein=p.A1326_P1327insPT;unalign_protein=p.T1330_P1331dupTP;inse
+   rtion_cDNA=ACACCT;insertion_gDNA=AGGTGT;imprecise;source=CCDS
+```
+
+## Deletion
+```bash
+$ transvar panno --ccds -i 'AADACL4:p.W263_I267delWRDAI'
+```
+```text
+AADACL4:p.W263_I267delWRDAI	CCDS30590 (protein_coding)	AADACL4	+
+   chr1:g.12726309_12726323del/c.787_801del/p.W263_I267delWRDAI	inside_[cds_in_exon_4]
+   left_align_protein=p.W263_I267delWRDAI;unalign_protein=p.W263_I267delWRDAI;im
+   precise;source=CCDS
+```
+
+## Block substitution
+```bash
+$ transvar panno --ccds -i 'ABCC3:p.Y556_V557delinsRRR'
+```
+```text
+ABCC3:p.Y556_V557delinsRRR	CCDS32681 (protein_coding)	ABCC3	+
+   chr17:g.48745254_48745259delinsAGGAGGAGG/c.1666_1671delinsAGGAGGAGG/p.Y556_V557delinsRRR	cds_in_exon_13
+   imprecise;source=CCDS
+```
+
+## Frame-shift variants
+
+```bash
+$ transvar panno --ccds -i 'A1BG:p.G132fs*2'
+```
+```text
+A1BG:p.G132fs*2	CCDS12976 (protein_coding)	A1BG	-
+   chr19:g.58863868delC/c.395delG/p.G132fs*2	cds_in_exon_4
+   left_align_cDNA=c.394delG;left_align_gDNA=g.58863867delC;candidates=g.5886387
+   3delG/c.393delC/g.58863869delG/c.389delC;source=CCDS
+```
+
+TransVar can also take protein identifiers such as  as input. For example,
+```bash
+$ transvar panno --refseq -i 'NP_006266.2:p.G240Afs*50'
+```
+```text
+NP_006266.2:p.G240Afs*50	NM_006275 (protein_coding)	SRSF6	+
+   chr20:g.42089385delA/c.717delA/p.G240Afs*50	cds_in_exon_6
+   left_align_cDNA=c.714delA;left_align_gDNA=g.42089382delA;candidates=g.4208938
+   7delG/c.719delG/g.42089386delG/c.718delG;dbxref=GeneID:6431,HGNC:10788,HPRD:0
+   9054,MIM:601944;aliases=NP_006266;source=RefSeq
+```
+The output gives the exact details of the mutation on the DNA levels, properly right-aligned. The `candidates` fields also include other equally-likely mutation identifiers. `candidates` have the format `[right-align-gDNA]/[right-align-cDNA]/[left-align-gDNA]/[left-align-cDNA]` for each hit and `,` separation between hits. 
+
+Similar applies when the underlying mutation is an insertion. TransVar can infer insertion sequence of under 3 base pairs long. For example,
+```bash
+$ transvar panno -i 'AASS:p.I355Mfs*10' --ccds
+```
+```text
+AASS:p.I355Mfs*10	CCDS5783 (protein_coding)	AASS	-
+   chr7:g.121753753_121753754insCC/c.1064_1065insGG/p.I355Mfs*10	cds_in_exon_9
+   left_align_cDNA=c.1064_1065insGG;left_align_gDNA=g.121753753_121753754insCC;c
+   andidates=g.121753753_121753754insGC/c.1064_1065insGC/g.121753753_121753754in
+   sGC/c.1064_1065insGC,g.121753753_121753754insTC/c.1064_1065insGA/g.121753753_
+   121753754insTC/c.1064_1065insGA,g.121753754_121753755insCA/c.1064_1065insGT/g
+   .121753753_121753754insAC/c.1063_1064insTG;source=CCDS
+```
+

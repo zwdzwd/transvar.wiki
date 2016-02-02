@@ -19,8 +19,6 @@ Q5VUM1:47	CCDS4972 (protein_coding)	C6ORF57	+
 ```
 TransVar use a keyword extension `ref` in `Q5VUM1:p.47refS` to differentiate from the synonymous mutation `Q5VUM1:p.47S`. The former notation specifies that the reference protein sequence is `S` while the later specifies the target protein sequence is `S`.
 
----
-
 ## Protein motif
 
 For example, one can find the genomic location of a DRY motif in protein P28222 by issuing the following command,
@@ -43,7 +41,7 @@ HTR1B:p.365_369refNPxxY	CCDS4986 (protein_coding)	HTR1B	-
    protein_sequence=NPIIY;cDNA_sequence=AAC..TAT;gDNA_sequence=ATA..GTT;source=C
    CDS
 ```
----
+
 ## Protein range
 
 ```bash

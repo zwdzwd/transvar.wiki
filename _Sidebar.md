@@ -1,5 +1,5 @@
 ### User Guides
-- [TransVar User Guide](TransVar User Guide)
+- [TransVar User Guide](Home)
 - [[Setup and customize TransVar]]
 - [[Use Additional Resources]]
 - [[Annotation From Protein Level]]

@@ -92,3 +92,5 @@ ENST00000338316|5:7802365|c.2663T>C	ENST00000338316 (protein_coding)	ADCY2	+
    hr5:g.7802365_7802366delTCinsCA,chr5:g.7802365_7802366delTCinsCG,chr5:g.78023
    65_7802366delTCinsCT;missense;aliases=ENSP00000342952;source=Ensembl
 ```
+
+## [[Use Additional Resources]]

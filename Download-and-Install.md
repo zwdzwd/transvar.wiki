@@ -1,18 +1,16 @@
 ## Dependency
 
-requires just Python 2.7 and a reasonably modern C compiler such as gcc.
+The only requirement for building TransVar are Python 2.7 and a reasonably modern C compiler such as gcc.
 
 ## Download the program
 
-current stable version: [v2.1.18.20151216](https://bitbucket.org/wanding/transvar/get/v2.1.18.20151216.zip)
+Latest release is available [here](https://github.com/zwdzwd/transvar/releases/latest)
 
-For all previous versions, see [TAGS](https://bitbucket.org/wanding/transvar/overview#tags).
+For all previous versions, see [here](https://github.com/zwdzwd/transvar/releases).
 
-For also stable 2.0.x version:
-[v2.0.12.20150626](https://bitbucket.org/wanding/transvar/get/v2.0.12.20150626.zip)
-
-For older 1.x version:
-[v1.40](https://bitbucket.org/wanding/transvar/get/v1.40.zip)
+### Other old stable releases
+ + stable 2.0.x version [v2.0.12.20150626](https://github.com/zwdzwd/transvar/releases/tag/v2.0.12.20150626.zip)
+ + stable 1.x version [v1.40](https://github.com/zwdzwd/transvar/releases/tag/v1.40.zip)
 
 ## Install
 

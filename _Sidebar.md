@@ -1,5 +1,6 @@
 ### User Guides
 - [TransVar User Guide](Home)
+- [[Download and Install]]
 - [[Quick Start]]
 - [[Setup and customize TransVar]]
 - [[Use Additional Resources]]

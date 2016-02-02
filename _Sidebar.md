@@ -1,4 +1,6 @@
 ### User Guides
 - [TransVar User Guide](TransVar User Guide)
 - [[Use Additional Resources]]
-- [FAQ](FAQ)
+- [[Annotation From Protein Level]]
+- [[Annotation From cDNA Level]]
+- [[FAQ]]

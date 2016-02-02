@@ -83,24 +83,3 @@ ACSL4:p.R133R	CCDS14548 (protein_coding)	ACSL4	-
    ;source=CCDS
 ```
 In those cases, TransVar prioritizes all the candidate base changes by minimizing the edit distance between the reference codon sequence and the target codon sequence. One of the optimal base changes is arbitrarily chosen as the default and all the candidates are included in the appended `CddMuts` entry.
-
-## annotate with additional resources
-
-For example, one could annotate SNP with dbSNP id by downloading the dbSNP files.
-This can be done by
-```bash
-transvar config --download_dbsnp
-```
-TransVar automatically download dbSNP file which correspoding to the current default reference version (as set in `transvar.cfg`). This also sets the entry in `transvar.cfg`.
-With dbSNP file downloaded, TransVar automatically looks for dbSNP id when performing annotation.
-```bash
-$ transvar panno -i 'A1CF:p.A309A' --ccds
-```
-```text
-A1CF:p.A309A	CCDS7243 (protein_coding)	A1CF	-
-   chr10:g.52576004T>G/c.927A>C/p.A309A	cds_in_exon_7
-   reference_codon=GCA;candidate_codons=GCC,GCG,GCT;candidate_snv_variants=chr10
-   :g.52576004T>C,chr10:g.52576004T>A;dbsnp=rs201831949(chr10:52576004T>G);synon
-   ymous;source=CCDS
-```
-Note that in order to use dbSNP, one must download the dbSNP database through `transvar config --download_dbsnp`, or by configure the `dbsnp` slot in the configure file via `transvar config -k dbsnp -v [path to dbSNP VCF]`. Manually set path for dbSNP file must have the file tabix indexed.

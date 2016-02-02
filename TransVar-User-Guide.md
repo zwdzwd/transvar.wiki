@@ -5,7 +5,7 @@ TransVar is a versatile annotator for 3-way conversion and annotation among geno
 
 ## [[Quick Start]]
 
-## [[Usage]]
+## [[Setup and customize TransVar]]
 
 ## [[Annotation From Protein Level]]
 

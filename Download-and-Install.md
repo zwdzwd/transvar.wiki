@@ -14,11 +14,6 @@ The only requirement for building TransVar are Python 2.7 and a reasonably moder
 
 ## Install
 
-### System-wise install (need root)
-```bash
-sudo python setup.py install
-```
-
 ### Local install
 ```bash
 python setup.py install --prefix [folder]
@@ -29,3 +24,8 @@ You can add it by putting
 `export PYTHONPATH=$PYTHONPATH:[folder]/lib/python-2.7/site-packages/` to your `.bashrc` (or `.profile` depending on your OS).
 
 The installed executable is `[folder]/bin/transvar`.
+
+### System-wise install (need root)
+```bash
+sudo python setup.py install
+```

@@ -17,14 +17,12 @@ For older 1.x version:
 ## Install
 
 ### System-wise install (need root)
-```
-#!bash
+```bash
 sudo python setup.py install
 ```
 
 ### Local install
-```
-#!bash
+```bash
 python setup.py install --prefix [folder]
 ```
 The installation will create two subfolders of `[folder]`: `[folder]/lib` (which would contain libraries) and `[folder]/bin` (which would contain transvar executable).

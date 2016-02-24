@@ -16,7 +16,7 @@ $ transvar panno -i 'A1CF:p.A309A' --ccds
 A1CF:p.A309A	CCDS7243 (protein_coding)	A1CF	-
    chr10:g.52576004T>G/c.927A>C/p.A309A	cds_in_exon_7
    reference_codon=GCA;candidate_codons=GCC,GCG,GCT;candidate_snv_variants=chr10
-   :g.52576004T>C,chr10:g.52576004T>A;dbsnp=rs201831949(chr10:52576004T>G);synon
-   ymous;source=CCDS
+   :g.52576004T>C,chr10:g.52576004T>A;dbsnp=rs201831949(chr10:52576004T>G);CSQN=
+   Synonymous;source=CCDS
 ```
 Note that in order to use dbSNP, one must download the dbSNP database through `transvar config --download_dbsnp`, or by configure the `dbsnp` slot in the configure file via `transvar config -k dbsnp -v [path to dbSNP VCF]`. Manually set path for dbSNP file must have the file tabix indexed.

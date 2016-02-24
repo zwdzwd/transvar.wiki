@@ -31,6 +31,18 @@ chr9:g.135782704C>G	CCDS55350 (protein_coding)	TSC1	-
    82705-135782706;ref_codon_seq=CTG;source=CCDS
 ```
 
+and a nonsense mutation:
+```bash
+$ transvar ganno -i 'chr1:g.115256530G>A' --ensembl
+```
+outputs
+```text
+chr1:g.115256530G>A	ENST00000369535 (protein_coding)	NRAS	-
+   chr1:g.115256530G>A/c.181C>T/p.Q61*	cds_in_exon_3
+   CSQN=Nonsense;codon_pos=115256528-115256529-115256530;ref_codon_seq=CAA;alias
+   es=ENSP00000358548;source=Ensembl
+```
+CSQN fields indicates a nonsense mutation.
 
 ## Short genomic regions
 

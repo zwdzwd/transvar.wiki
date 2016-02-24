@@ -66,8 +66,8 @@ outputs
 PIK3CA:p.E545K	ENST00000263967 (protein_coding)	PIK3CA	+
    chr3:g.178936091G>A/c.1633G>A/p.E545K	cds_in_exon_10
    reference_codon=GAG;candidate_codons=AAG,AAA;candidate_mnv_variants=chr3:g.17
-   8936091_178936093delGAGinsAAA;dbsnp=rs104886003(chr3:178936091G>A);missense;a
-   liases=ENSP00000263967;source=Ensembl
+   8936091_178936093delGAGinsAAA;dbsnp=rs104886003(chr3:178936091G>A);CSQN=Misse
+   nse;aliases=ENSP00000263967;source=Ensembl
 ```
 
 One may encounter **ambiguous cases** where the multiple substitutions exist in explaining the amino acid change. For example,
@@ -80,8 +80,8 @@ ACSL4:p.R133R	CCDS14548 (protein_coding)	ACSL4	-
    chrX:g.108926078G>T/c.399C>A/p.R133R	cds_in_exon_2
    reference_codon=CGC;candidate_codons=AGG,AGA,CGA,CGG,CGT;candidate_snv_varian
    ts=chrX:g.108926078G>C,chrX:g.108926078G>A;candidate_mnv_variants=chrX:g.1089
-   26078_108926080delGCGinsCCT,chrX:g.108926078_108926080delGCGinsTCT;synonymous
-   ;source=CCDS
+   26078_108926080delGCGinsCCT,chrX:g.108926078_108926080delGCGinsTCT;CSQN=Synon
+   ymous;source=CCDS
 ```
 In those cases, TransVar prioritizes all the candidate base changes by minimizing the edit distance between the reference codon sequence and the target codon sequence. One of the optimal base changes is arbitrarily chosen as the default and all the candidates are included in the appended `CddMuts` entry.
 

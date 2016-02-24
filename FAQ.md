@@ -87,8 +87,8 @@ $ transvar panno --ccds -i 'PIK3CA:p.Glu545Lys' --aa3
 PIK3CA:p.Glu545Lys	CCDS43171 (protein_coding)	PIK3CA	+
    chr3:g.178936091G>A/c.1633G>A/p.Glu545Lys	cds_in_exon_9
    reference_codon=GAG;candidate_codons=AAG,AAA;candidate_mnv_variants=chr3:g.17
-   8936091_178936093delGAGinsAAA;dbsnp=rs104886003(chr3:178936091G>A);missense;s
-   ource=CCDS
+   8936091_178936093delGAGinsAAA;dbsnp=rs104886003(chr3:178936091G>A);CSQN=Misse
+   nse;source=CCDS
 ```
 
 ## How can I let TransVar output sequence context?

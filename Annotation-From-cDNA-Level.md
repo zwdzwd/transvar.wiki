@@ -10,8 +10,8 @@ outputs
 ```text
 PIK3CA:c.1633G>A	CCDS43171 (protein_coding)	PIK3CA	+
    chr3:g.178936091G>A/c.1633G>A/p.E545K	cds_in_exon_9
-   dbsnp=rs104886003(chr3:178936091G>A);missense;reference_codon=GAG;alternative
-   _codon=AAG;source=CCDS
+   dbsnp=rs104886003(chr3:178936091G>A);CSQN=Missense;reference_codon=GAG;altern
+   ative_codon=AAG;source=CCDS
 ```
 
 The SNV can be in the intronic region, e.g.,

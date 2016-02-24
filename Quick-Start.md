@@ -17,13 +17,13 @@ outputs show two hits from the two databases, i.e., UCSC and CCDS.
 PIK3CA:p.E545K	NM_006218 (protein_coding)	PIK3CA	+
    chr3:g.178936091G>A/c.1633G>A/p.E545K	cds_in_exon_10
    reference_codon=GAG;candidate_codons=AAG,AAA;candidate_mnv_variants=chr3:g.17
-   8936091_178936093delGAGinsAAA;dbsnp=rs104886003(chr3:178936091G>A);missense;s
-   ource=UCSCRefGene
+   8936091_178936093delGAGinsAAA;dbsnp=rs104886003(chr3:178936091G>A);CSQN=Misse
+   nse;source=UCSCRefGene
 PIK3CA:p.E545K	CCDS43171 (protein_coding)	PIK3CA	+
    chr3:g.178936091G>A/c.1633G>A/p.E545K	cds_in_exon_9
    reference_codon=GAG;candidate_codons=AAG,AAA;candidate_mnv_variants=chr3:g.17
-   8936091_178936093delGAGinsAAA;dbsnp=rs104886003(chr3:178936091G>A);missense;s
-   ource=CCDS
+   8936091_178936093delGAGinsAAA;dbsnp=rs104886003(chr3:178936091G>A);CSQN=Misse
+   nse;source=CCDS
 ```
 One could provide input based on transcript ID, e.g `NM_006218.1:p.E545K` and TransVar would automatically restrict to the provided transcript.
 ```
@@ -34,6 +34,6 @@ outputs
 NM_006218.2:p.E545K	NM_006218 (protein_coding)	PIK3CA	+
    chr3:g.178936091G>A/c.1633G>A/p.E545K	cds_in_exon_10
    reference_codon=GAG;candidate_codons=AAG,AAA;candidate_mnv_variants=chr3:g.17
-   8936091_178936093delGAGinsAAA;dbsnp=rs104886003(chr3:178936091G>A);missense;s
-   ource=UCSCRefGene
+   8936091_178936093delGAGinsAAA;dbsnp=rs104886003(chr3:178936091G>A);CSQN=Misse
+   nse;source=UCSCRefGene
 ```

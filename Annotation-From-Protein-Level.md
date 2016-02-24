@@ -157,6 +157,36 @@ AASS:p.I355Mfs*10	CCDS5783 (protein_coding)	AASS	-
    .121753753_121753754insAC/c.1063_1064insTG;source=CCDS
 ```
 
+## Whole transcript
+
+TransVar provides an easy way to investigate a whole transcript by supplying the gene id.
+```bash
+$ transvar panno -i 'Dnmt3a' --refseq
+```
+outputs the basic information of transcripts of the protein, in an intuitive way,
+```text
+Dnmt3a	XM_005264176 (protein_coding)	DNMT3A	-
+   chr2:g.25451421_25537541/c.1_2739/p.M1_*913	whole_transcript
+   promoter=chr2:25537541_25538541;#exons=23;cds=chr2:25457148_25536853
+Dnmt3a	XM_005264175 (protein_coding)	DNMT3A	-
+   chr2:g.25451421_25537354/c.1_2739/p.M1_*913	whole_transcript
+   promoter=chr2:25537354_25538354;#exons=23;cds=chr2:25457148_25536853
+Dnmt3a	XM_005264177 (protein_coding)	DNMT3A	-
+   chr2:g.25451421_25475145/c.1_2070/p.M1_*690	whole_transcript
+   promoter=chr2:25475145_25476145;#exons=18;cds=chr2:25457148_25471091
+Dnmt3a	NM_175629 (protein_coding)	DNMT3A	-
+   chr2:g.25455830_25565459/c.1_2739/p.M1_*913	whole_transcript
+   promoter=chr2:25565459_25566459;#exons=23;cds=chr2:25457148_25536853
+Dnmt3a	NM_022552 (protein_coding)	DNMT3A	-
+   chr2:g.25455830_25564784/c.1_2739/p.M1_*913	whole_transcript
+   promoter=chr2:25564784_25565784;#exons=23;cds=chr2:25457148_25536853
+Dnmt3a	NM_153759 (protein_coding)	DNMT3A	-
+   chr2:g.25455830_25475184/c.1_2172/p.M1_*724	whole_transcript
+   promoter=chr2:25475184_25476184;#exons=19;cds=chr2:25457148_25475066
+Dnmt3a	NM_175630 (protein_coding)	DNMT3A	-
+   chr2:g.25504321_25565459/c.1_501/p.M1_*167	whole_transcript
+   promoter=chr2:25565459_25566459;#exons=4;cds=chr2:25505257_25536853
+```
 
 ## Search alternative codon identifiers
 

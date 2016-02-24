@@ -331,6 +331,26 @@ chr19:g.41950335_41951908	ENSMUST00000166517 (retained_intron)	MMS19	-
 ```
 The result shows that 99.43% of the target region is inside the promoter region. The overlap is as long as 1564 base pairs.
 
+## Annotate UTR region
+```bash
+$ transvar ganno -i 'chr2:25564781G>T' --refseq
+```
+results in a UTR-containing CSQN field
+```text
+chr2:25564781G>T	NM_022552 (protein_coding)	DNMT3A	-
+   chr2:g.25564781G>T/c.1-27928C>A/.	5-UTR;noncoding_exon_1
+   CSQN=5-UTR;dbxref=GeneID:1788,HGNC:2978,HPRD:04141,MIM:602769;aliases=NP_0720
+   46;source=RefSeq
+chr2:25564781G>T	NM_175629 (protein_coding)	DNMT3A	-
+   chr2:g.25564781G>T/c.1-27928C>A/.	5-UTR;intron_between_exon_1_and_2
+   CSQN=Intronic;dbxref=GeneID:1788,HGNC:2978,HPRD:04141,MIM:602769;aliases=NP_7
+   83328;source=RefSeq
+chr2:25564781G>T	NM_175630 (protein_coding)	DNMT3A	-
+   chr2:g.25564781G>T/c.1-27928C>A/.	5-UTR;intron_between_exon_1_and_2
+   CSQN=Intronic;dbxref=GeneID:1788,HGNC:2978,HPRD:04141,MIM:602769;aliases=NP_7
+   83329;source=RefSeq
+```
+
 ## Annotate non-coding RNA
 Given Ensembl, GENCODE or RefSeq database, one could annotate non-coding transcripts such as lncRNA.
 E.g.,

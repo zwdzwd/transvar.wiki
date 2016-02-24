@@ -61,15 +61,15 @@ TransVar performs local alignment to allow long haplotype to be decomposed into 
 $ transvar ganno --ccds -i 'chr20:g.645097_645111delinsGTGCGATACCCAGGAG' --haplotype
 ```
 leads to 2 snv and one insertion
-```
+```text
 chr20:g.645097_645111delinsGTGCGATACCCAGGAG	CCDS13006 (protein_coding)	SCRT2	-
    chr20:g.645098G>T/c.141C>A/p.A47A	cds_in_exon_2
-   synonymous;codon_pos=645098-645099-645100;ref_codon_seq=GCC;source=CCDS
+   CSQN=Synonymous;codon_pos=645098-645099-645100;ref_codon_seq=GCC;source=CCDS
 chr20:g.645097_645111delinsGTGCGATACCCAGGAG	CCDS13006 (protein_coding)	SCRT2	-
    chr20:g.645101_645102insA/c.137_138insT/p.A47Rfs*350	cds_in_exon_2
    left_align_gDNA=g.645101_645102insA;unalign_gDNA=g.645101_645102insA;insertio
    n_gDNA=A;left_align_cDNA=c.137_138insT;unalign_cDNA=c.137_138insT;insertion_c
-   DNA=T;source=CCDS
+   DNA=T;CSQN=Frameshift;source=CCDS
 chr20:g.645097_645111delinsGTGCGATACCCAGGAG	CCDS13006 (protein_coding)	SCRT2	-
    chr20:g.645107T>A/c.134-2A>T/.	intron_between_exon_1_and_2
    acceptor_splice_site_of_exon_1_at_chr20:645106;source=CCDS
@@ -83,7 +83,7 @@ For example,
 ```bash
 $ transvar panno --ccds -i 'PIK3CA:p.Glu545Lys' --aa3
 ```
-```
+```text
 PIK3CA:p.Glu545Lys	CCDS43171 (protein_coding)	PIK3CA	+
    chr3:g.178936091G>A/c.1633G>A/p.Glu545Lys	cds_in_exon_9
    reference_codon=GAG;candidate_codons=AAG,AAA;candidate_mnv_variants=chr3:g.17
@@ -97,7 +97,7 @@ The option `--aacontext 5` output +/- 5bp protein sequence context.
 ```bash
 $ transvar ganno -i 'chr17:7577124' --ccds --aacontext 5
 ```
-```
+```text
 chr17:7577124	CCDS11118 (protein_coding)	TP53	-
    chr17:g.7577124C>/c.814G>/p.V272	cds_in_exon_7
    is_gene_body;aacontext=RNSFE[V]RVCAC;codon_pos=7577122-7577123-7577124;source
@@ -127,13 +127,13 @@ Yes, but only in input. For example, `c.508_509CC>TT`
 ```bash
 $ transvar canno --ccds -i 'A1CF:c.508_509CC>TT'
 ```
-```
+```text
 A1CF:c.508_509CC>TT	CCDS7241 (protein_coding)	A1CF	-
    chr10:g.52595929_52595930delinsAA/c.508_509delinsTT/p.P170L	inside_[cds_in_exon_4]
-   codon_cDNA=508-509-510;source=CCDS
+   codon_cDNA=508-509-510;CSQN=Missense;source=CCDS
 A1CF:c.508_509CC>TT	CCDS7242 (protein_coding)	A1CF	-
    chr10:g.52595929_52595930delinsAA/c.508_509delinsTT/p.P170L	inside_[cds_in_exon_4]
-   codon_cDNA=508-509-510;source=CCDS
+   codon_cDNA=508-509-510;CSQN=Missense;source=CCDS
 ```
 
 ## Does TransVar support relaxed input without 'g.', 'c.' and 'p.'?

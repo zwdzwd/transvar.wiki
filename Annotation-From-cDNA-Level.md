@@ -35,7 +35,8 @@ outputs
 ```text
 ABCB11:c.1198-8_1202	CCDS46444 (protein_coding)	ABCB11	-
    chr2:g.169833193_169833205GGTTTCTGGAGTG/c.1198-8_1202CACTCCAGAAACC/p.400_401KP	from_[cds_in_exon_11]_to_[intron_between_exon_10_and_11]
-   acceptor_splice_site_on_exon_11_at_chr2:169833198_included;source=CCDS
+   CSQN=SpliceAcceptor;C2=acceptor_splice_site_on_exon_11_at_chr2:169833198_incl
+   uded;source=CCDS
 ```
 
 ## reverse annotation of nucleotide insertion
@@ -155,7 +156,8 @@ ADAM33:c.991_992insC	CCDS13058 (protein_coding)	ADAM33	-
    chr20:g.3654142_3654143insG/c.991_992insC/.	inside_[cds_in_exon_11]
    left_align_gDNA=g.3654142_3654143insG;unalign_gDNA=g.3654142_3654143insG;inse
    rtion_gDNA=G;left_align_cDNA=c.991_992insC;unalign_cDNA=c.991_992insC;inserti
-   on_cDNA=C;acceptor_splice_site_on_exon_11_at_chr20:3654144;source=CCDS
+   on_cDNA=C;CSQN=SpliceAcceptor;C2=acceptor_splice_site_on_exon_11_at_chr20:365
+   4144;source=CCDS
 ```
 
 ## reverse annotation of nucleotide deletion
@@ -207,8 +209,9 @@ ABCB11:c.1198-8_1199delcactccagAA	CCDS46444 (protein_coding)	ABCB11	-
    chr2:g.169833196_169833205delTTCTGGAGTG/c.1198-8_1199delCACTCCAGAA/.	from_[cds_in_exon_11]_to_[intron_between_exon_10_and_11]
    left_align_gDNA=g.169833196_169833205delTTCTGGAGTG;unaligned_gDNA=g.169833196
    _169833205delTTCTGGAGTG;left_align_cDNA=c.1198-8_1199delCACTCCAGAA;unalign_cD
-   NA=c.1198-8_1199delCACTCCAGAA;acceptor_splice_site_on_exon_11_at_chr2:1698331
-   98_lost;deletion_gDNA=TTCTGGAGTG;deletion_cDNA=CACTCCAGAA;source=CCDS
+   NA=c.1198-8_1199delCACTCCAGAA;CSQN=SpliceAcceptor;C2=acceptor_splice_site_on_
+   exon_11_at_chr2:169833198_lost;deletion_gDNA=TTCTGGAGTG;deletion_cDNA=CACTCCA
+   GAA;source=CCDS
 ```
 
 
@@ -258,7 +261,7 @@ $ transvar canno --ccds -i 'A1CF:c.1459_1460+3delinsCC'
 ```text
 A1CF:c.1459_1460+3delinsCC	CCDS7241 (protein_coding)	A1CF	-
    chr10:g.52570797_52570801delinsGG/c.1459_1460+3delinsCC/.	from_[intron_between_exon_9_and_10]_to_[cds_in_exon_9]
-   donor_splice_site_on_exon_9_at_chr10:52570799;source=CCDS
+   CSQN=SpliceDonor;C2=donor_splice_site_on_exon_9_at_chr10:52570799;source=CCDS
 ```
 
 

@@ -74,6 +74,7 @@ One may encounter **ambiguous cases** where the multiple substitutions exist in 
 ```bash
 $ transvar panno -i ACSL4:p.R133R --ccds
 ```
+outputs
 ```text
 ACSL4:p.R133R	CCDS14548 (protein_coding)	ACSL4	-
    chrX:g.108926078G>T/c.399C>A/p.R133R	cds_in_exon_2

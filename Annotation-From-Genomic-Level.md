@@ -42,8 +42,9 @@ outputs
 ```text
 chr3:g.178936091_178936192	CCDS43171 (protein_coding)	PIK3CA	+
    chr3:g.178936091_178936192/c.1633_1664+70/p.E545_R555	from_[cds_in_exon_9]_to_[intron_between_exon_9_and_10]
-   donor_splice_site_on_exon_9_at_chr3:178936123_included;start_codon=178936091-
-   178936092-178936093;end_codon=178936121-178936122-178936984;source=CCDS
+   CSQN=SpliceDonor;C2=donor_splice_site_on_exon_9_at_chr3:178936123_included;st
+   art_codon=178936091-178936092-178936093;end_codon=178936121-178936122-1789369
+   84;source=CCDS
 ```
 	
 Results indicates the beginning position is at coding region while ending position is at intronic region (c.1633_1664+70).

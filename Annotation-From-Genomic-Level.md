@@ -189,6 +189,34 @@ chr2:g.234183372_234183383del	CCDS54438 (protein_coding)	ATG16L1	+
    nse;source=CCDS
 ```
 
+### Control the length of reference deletion
+
+TransVar reduces the reference sequence in a deletion to its length when the deleted reference sequence is too long. For example
+```bash
+$ transvar ganno -i 'chr14:g.101347000_101347023del' --ensembl
+```
+outputs
+```text
+chr14:g.101347000_101347023del	ENST00000534062 (protein_coding)	RTL1	-
+   chr14:g.101347000_101347023del24/c.4074+29_4074+52del24/.	inside_[3-UTR;noncoding_exon_1]
+   left_align_gDNA=g.101347000_101347023del24;unaligned_gDNA=g.101347000_1013470
+   23del24;left_align_cDNA=c.4074+29_4074+52del24;unalign_cDNA=c.4074del24;alias
+   es=ENSP00000435342;source=Ensembl
+```
+where the deletion sequence is reduced to its length (24). The `--seqmax` option changes the length threshold (default:10) when this behavior occur. When `--seqmax` is given a negative number, the threshold is lifted such that the reference sequence is always reported regardless of its length, i.e.,
+```bash
+$ transvar ganno -i 'chr14:g.101347000_101347023del' --ensembl --seqmax -1
+```
+outputs the full reference sequence:
+```text
+chr14:g.101347000_101347023del	ENST00000534062 (protein_coding)	RTL1	-
+   chr14:g.101347000_101347023delTTGGGGTGAGAAATAGAGGGGACT/c.4074+29_4074+52delAGTCCCCTCTATTTCTCACCCCAA/.	inside_[3-UTR;noncoding_exon_1]
+   left_align_gDNA=g.101347000_101347023delTTGGGGTGAGAAATAGAGGGGACT;unaligned_gD
+   NA=g.101347000_101347023delTTGGGGTGAGAAATAGAGGGGACT;left_align_cDNA=c.4074+29
+   _4074+52delAGTCCCCTCTATTTCTCACCCCAA;unalign_cDNA=c.4074delAGTCCCCTCTATTTCTCAC
+   CCCAA;aliases=ENSP00000435342;source=Ensembl
+```
+
 ## Insertions
 
 An in-frame insertion of three nucleotides

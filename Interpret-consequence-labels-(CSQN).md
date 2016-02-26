@@ -4,15 +4,16 @@ The consequence label is in the following alphabet:
 
 | label | interpretation |
 |-------|----------------|
+| Synonymous | Variation in protein-coding sequence results in the same protein sequence |
 | Missense | Single or multiple amino acid substitution to protein-coding gene |
 | Nonsense | Introduction of stop codon by single, multiple amino acid substitution or in-frame insertion |
 |--- Coding Start/Stop ---|-----|
 | CdsStartLoss | Loss of coding start |
 | CdsStopLoss | Loss of coding stop |
 |--- Coding Insertion/Deletion ---|-----|
-| Frameshift | frameshift mutation to a protein-coding gene |
-| InFrameDeletion | in-frame deletion to a protein-coding gene |
-| InFrameInsertion | in-frame insertion to a protein-coding gene |
+| Frameshift | Frameshift mutation to a protein-coding gene |
+| InFrameDeletion | In-frame deletion to a protein-coding gene |
+| InFrameInsertion | In-frame insertion to a protein-coding gene |
 |--- Intronic ---|-----|
 | IntronicSNV | Intronic single nucleotide variation |
 | IntronicDeletion | Intronic deletion |
@@ -24,12 +25,12 @@ The consequence label is in the following alphabet:
 | IntergenicInsertion | Intergenic insertion |
 | IntergenicBlockSubstitution | Intergenic block substitution |
 |--- Splice site ---|-----|
-| SpliceDonorDeletion | deletion occurs to splice donor |
-| SpliceAcceptorDeletion | deletion occurs to splice acceptor |
-| SpliceDonorSNV | single-nucleotide variation at splice donor |
-| SpliceAcceptorSNV | single-nucleotide variation at splice acceptor |
-| SpliceDonorBlockSubstitution | block substitution occurs at splice donor |
-| SpliceAcceptorBlockSubstitution | block substitution occurs at splice acceptor |
-| SpliceDonorInsertion | insertion at splice donor |
-| SpliceAcceptorInsertion | insertion at splice acceptor |
+| SpliceDonorDeletion | Deletion occurs to splice donor |
+| SpliceAcceptorDeletion | Deletion occurs to splice acceptor |
+| SpliceDonorSNV | Single-nucleotide variation at splice donor |
+| SpliceAcceptorSNV | Single-nucleotide variation at splice acceptor |
+| SpliceDonorBlockSubstitution | Block substitution occurs at splice donor |
+| SpliceAcceptorBlockSubstitution | Block substitution occurs at splice acceptor |
+| SpliceDonorInsertion | Insertion at splice donor |
+| SpliceAcceptorInsertion | Insertion at splice acceptor |
 

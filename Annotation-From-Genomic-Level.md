@@ -58,7 +58,7 @@ chr3:g.178936091_178936192	CCDS43171 (protein_coding)	PIK3CA	+
    91-178936092-178936093;end_codon=178936121-178936122-178936984;source=CCDS
 ```
 	
-Results indicates the beginning position is at coding region while ending position is at intronic region (c.1633_1664+70).
+Results indicates the beginning position is at coding region while ending position is at intronic region (c.1633_1664+70). Note that there is no consequence label (`CSQN` tag) when performing a region annotation (instead of a variant).
 
 For intergenic sites, TransVar also reports the identity and distance to the gene upstream and downstream. For example, `chr6:116991832` is simply annotated as intergenic in the original annotation. TransVar reveals that it is 1,875 bp downstream to ZUFSP and 10,518 bp upstream to KPNA5 showing a vicinity to the gene ZUFSP. There is no limit in the reported distance. If a site is at the end of the chromosome, TransVar is able to report the distance to the telomere.
 
@@ -188,7 +188,7 @@ chr2:g.234183372_234183383del	CCDS54438 (protein_coding)	ATG16L1	+
    l12;source=CCDS
 ```
 
-### Control the length of reference deletion
+### Control the length of reference sequence
 
 TransVar reduces the reference sequence in a deletion to its length when the deleted reference sequence is too long. For example
 ```bash

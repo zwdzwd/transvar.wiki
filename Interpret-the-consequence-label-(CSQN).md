@@ -6,24 +6,24 @@ The consequence label is in the following alphabet:
 |-------|----------------|
 | Missense | Single or multiple amino acid substitution to protein-coding gene |
 | Nonsense | Introduction of stop codon by single, multiple amino acid substitution or in-frame insertion |
-|-- Coding Start/Stop --|-----|
+|--- Coding Start/Stop ---|-----|
 | CdsStartLoss | Loss of coding start |
 | CdsStopLoss | Loss of coding stop |
-|-- Coding Insertion/Deletion --|-----|
+|--- Coding Insertion/Deletion ---|-----|
 | Frameshift | frameshift mutation to a protein-coding gene |
 | InFrameDeletion | in-frame deletion to a protein-coding gene |
 | InFrameInsertion | in-frame insertion to a protein-coding gene |
-|-- Intronic --|-----|
+|--- Intronic ---|-----|
 | IntronicSNV | Intronic single nucleotide variation |
 | IntronicDeletion | Intronic deletion |
 | IntronicInsertion | Intronic insertion |
 | IntronicBlockSubstitution | Intronic block substitution |
-|-- Intergenic --|-----|
+|--- Intergenic ---|-----|
 | IntergenicSNV | Intergenic single nucleotide variation |
 | IntergenicDeletion | Intergenic deletion |
 | IntergenicInsertion | Intergenic insertion |
 | IntergenicBlockSubstitution | Intergenic block substitution |
-|-- Splice site--|-----|
+|--- Splice site ---|-----|
 | SpliceDonorDeletion | deletion occurs to splice donor |
 | SpliceAcceptorDeletion | deletion occurs to splice acceptor |
 | SpliceDonorSNV | single-nucleotide variation at splice donor |

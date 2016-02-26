@@ -202,7 +202,7 @@ chr14:g.101347000_101347023del	ENST00000534062 (protein_coding)	RTL1	-
    g.101347000_101347023del24;left_align_cDNA=c.4074+29_4074+52del24;unalign_cDN
    A=c.4074del24;aliases=ENSP00000435342;source=Ensembl
 ```
-where the deletion sequence is reduced to its length (24). The `--seqmax` option changes the length threshold (default:10) when this behavior occur. When `--seqmax` is given a negative number, the threshold is lifted such that the reference sequence is always reported regardless of its length, i.e.,
+where the deletion sequence is reduced to its length (`del24`). The `--seqmax` option changes the length threshold (default:10) when this behavior occur. When `--seqmax` is given a negative number, the threshold is lifted such that the reference sequence is always reported regardless of its length, i.e.,
 ```bash
 $ transvar ganno -i 'chr14:g.101347000_101347023del' --ensembl --seqmax -1
 ```

@@ -10,8 +10,8 @@ $ transvar ganno --ccds -i 'chr3:g.178936091G>A'
 outputs
 ```text
 chr3:g.178936091G>A	CCDS43171 (protein_coding)	PIK3CA	+
-   chr3:g.178936091G>A/c.1633G>A/p.E545K	cds_in_exon_9
-   dbsnp=rs104886003(chr3:178936091G>A);CSQN=Missense;codon_pos=178936091-178936
+   chr3:g.178936091G>A/c.1633G>A/p.E545K	inside_[cds_in_exon_9]
+   CSQN=Missense;dbsnp=rs104886003(chr3:178936091G>A);codon_pos=178936091-178936
    092-178936093;ref_codon_seq=GAG;source=CCDS
 ```
 
@@ -22,12 +22,12 @@ $ transvar ganno -i "chr9:g.135782704C>G" --ccds
 outputs
 ```text
 chr9:g.135782704C>G	CCDS6956 (protein_coding)	TSC1	-
-   chr9:g.135782704C>G/c.1317G>C/p.L439L	cds_in_exon_11
-   dbsnp=rs770692313(chr9:135782704C>G);CSQN=Synonymous;codon_pos=135782704-1357
+   chr9:g.135782704C>G/c.1317G>C/p.L439L	inside_[cds_in_exon_11]
+   CSQN=Synonymous;dbsnp=rs770692313(chr9:135782704C>G);codon_pos=135782704-1357
    82705-135782706;ref_codon_seq=CTG;source=CCDS
 chr9:g.135782704C>G	CCDS55350 (protein_coding)	TSC1	-
-   chr9:g.135782704C>G/c.1164G>C/p.L388L	cds_in_exon_10
-   dbsnp=rs770692313(chr9:135782704C>G);CSQN=Synonymous;codon_pos=135782704-1357
+   chr9:g.135782704C>G/c.1164G>C/p.L388L	inside_[cds_in_exon_10]
+   CSQN=Synonymous;dbsnp=rs770692313(chr9:135782704C>G);codon_pos=135782704-1357
    82705-135782706;ref_codon_seq=CTG;source=CCDS
 ```
 
@@ -38,7 +38,7 @@ $ transvar ganno -i 'chr1:g.115256530G>A' --ensembl
 outputs
 ```text
 chr1:g.115256530G>A	ENST00000369535 (protein_coding)	NRAS	-
-   chr1:g.115256530G>A/c.181C>T/p.Q61*	cds_in_exon_3
+   chr1:g.115256530G>A/c.181C>T/p.Q61*	inside_[cds_in_exon_3]
    CSQN=Nonsense;codon_pos=115256528-115256529-115256530;ref_codon_seq=CAA;alias
    es=ENSP00000358548;source=Ensembl
 ```
@@ -54,9 +54,8 @@ outputs
 ```text
 chr3:g.178936091_178936192	CCDS43171 (protein_coding)	PIK3CA	+
    chr3:g.178936091_178936192/c.1633_1664+70/p.E545_R555	from_[cds_in_exon_9]_to_[intron_between_exon_9_and_10]
-   CSQN=SpliceDonor;C2=donor_splice_site_on_exon_9_at_chr3:178936123_included;st
-   art_codon=178936091-178936092-178936093;end_codon=178936121-178936122-1789369
-   84;source=CCDS
+   C2=donor_splice_site_on_exon_9_at_chr3:178936123_included;start_codon=1789360
+   91-178936092-178936093;end_codon=178936121-178936122-178936984;source=CCDS
 ```
 	
 Results indicates the beginning position is at coding region while ending position is at intronic region (c.1633_1664+70).
@@ -103,19 +102,19 @@ outputs
 ```text
 chr2:g.234183368_234183380del	CCDS2502 (protein_coding)	ATG16L1	+
    chr2:g.234183368_234183380del13/c.841_853del13/p.T281Lfs*5	inside_[cds_in_exon_8]
-   left_align_gDNA=g.234183367_234183379del13;unaligned_gDNA=g.234183368_2341833
-   80del13;left_align_cDNA=c.840_852del13;unalign_cDNA=c.841_853del13;CSQN=Frame
-   shift;source=CCDS
+   CSQN=Frameshift;left_align_gDNA=g.234183367_234183379del13;unaligned_gDNA=g.2
+   34183368_234183380del13;left_align_cDNA=c.840_852del13;unalign_cDNA=c.841_853
+   del13;source=CCDS
 chr2:g.234183368_234183380del	CCDS2503 (protein_coding)	ATG16L1	+
    chr2:g.234183368_234183380del13/c.898_910del13/p.T300Lfs*5	inside_[cds_in_exon_9]
-   left_align_gDNA=g.234183367_234183379del13;unaligned_gDNA=g.234183368_2341833
-   80del13;left_align_cDNA=c.897_909del13;unalign_cDNA=c.898_910del13;CSQN=Frame
-   shift;source=CCDS
+   CSQN=Frameshift;left_align_gDNA=g.234183367_234183379del13;unaligned_gDNA=g.2
+   34183368_234183380del13;left_align_cDNA=c.897_909del13;unalign_cDNA=c.898_910
+   del13;source=CCDS
 chr2:g.234183368_234183380del	CCDS54438 (protein_coding)	ATG16L1	+
    chr2:g.234183368_234183380del13/c.409_421del13/p.T137Lfs*5	inside_[cds_in_exon_5]
-   left_align_gDNA=g.234183367_234183379del13;unaligned_gDNA=g.234183368_2341833
-   80del13;left_align_cDNA=c.408_420del13;unalign_cDNA=c.409_421del13;CSQN=Frame
-   shift;source=CCDS
+   CSQN=Frameshift;left_align_gDNA=g.234183367_234183379del13;unaligned_gDNA=g.2
+   34183368_234183380del13;left_align_cDNA=c.408_420del13;unalign_cDNA=c.409_421
+   del13;source=CCDS
 ```
 Note the difference between left-aligned identifier and the right aligned identifier.
 
@@ -127,21 +126,21 @@ outputs
 ```text
 chr2:g.234183368_234183379del	CCDS2502 (protein_coding)	ATG16L1	+
    chr2:g.234183368_234183379del12/c.841_852del12/p.T281_G284delTHPG	inside_[cds_in_exon_8]
-   left_align_gDNA=g.234183367_234183378del12;unaligned_gDNA=g.234183368_2341833
-   79del12;left_align_cDNA=c.840_851del12;unalign_cDNA=c.841_852del12;CSQN=InFra
-   meDeletion;left_align_protein=p.T281_G284delTHPG;unalign_protein=p.T281_G284d
+   CSQN=InFrameDeletion;left_align_gDNA=g.234183367_234183378del12;unaligned_gDN
+   A=g.234183368_234183379del12;left_align_cDNA=c.840_851del12;unalign_cDNA=c.84
+   1_852del12;left_align_protein=p.T281_G284delTHPG;unalign_protein=p.T281_G284d
    elTHPG;source=CCDS
 chr2:g.234183368_234183379del	CCDS2503 (protein_coding)	ATG16L1	+
    chr2:g.234183368_234183379del12/c.898_909del12/p.T300_G303delTHPG	inside_[cds_in_exon_9]
-   left_align_gDNA=g.234183367_234183378del12;unaligned_gDNA=g.234183368_2341833
-   79del12;left_align_cDNA=c.897_908del12;unalign_cDNA=c.898_909del12;CSQN=InFra
-   meDeletion;left_align_protein=p.T300_G303delTHPG;unalign_protein=p.T300_G303d
+   CSQN=InFrameDeletion;left_align_gDNA=g.234183367_234183378del12;unaligned_gDN
+   A=g.234183368_234183379del12;left_align_cDNA=c.897_908del12;unalign_cDNA=c.89
+   8_909del12;left_align_protein=p.T300_G303delTHPG;unalign_protein=p.T300_G303d
    elTHPG;source=CCDS
 chr2:g.234183368_234183379del	CCDS54438 (protein_coding)	ATG16L1	+
    chr2:g.234183368_234183379del12/c.409_420del12/p.T137_G140delTHPG	inside_[cds_in_exon_5]
-   left_align_gDNA=g.234183367_234183378del12;unaligned_gDNA=g.234183368_2341833
-   79del12;left_align_cDNA=c.408_419del12;unalign_cDNA=c.409_420del12;CSQN=InFra
-   meDeletion;left_align_protein=p.T137_G140delTHPG;unalign_protein=p.T137_G140d
+   CSQN=InFrameDeletion;left_align_gDNA=g.234183367_234183378del12;unaligned_gDN
+   A=g.234183368_234183379del12;left_align_cDNA=c.408_419del12;unalign_cDNA=c.40
+   9_420del12;left_align_protein=p.T137_G140delTHPG;unalign_protein=p.T137_G140d
    elTHPG;source=CCDS
 ```
 
@@ -153,15 +152,15 @@ outputs
 ```text
 chr12:g.53703425_53703427del	CCDS8856 (protein_coding)	AAAS	-
    chr12:g.53703427_53703429delCCC/c.769_771delGGG/p.G257delG	inside_[cds_in_exon_8]
-   left_align_gDNA=g.53703424_53703426delCCC;unaligned_gDNA=g.53703425_53703427d
-   elCCC;left_align_cDNA=c.766_768delGGG;unalign_cDNA=c.768_770delGGG;CSQN=InFra
-   meDeletion;left_align_protein=p.G256delG;unalign_protein=p.G256delG;source=CC
+   CSQN=InFrameDeletion;left_align_gDNA=g.53703424_53703426delCCC;unaligned_gDNA
+   =g.53703425_53703427delCCC;left_align_cDNA=c.766_768delGGG;unalign_cDNA=c.768
+   _770delGGG;left_align_protein=p.G256delG;unalign_protein=p.G256delG;source=CC
    DS
 chr12:g.53703425_53703427del	CCDS53797 (protein_coding)	AAAS	-
    chr12:g.53703427_53703429delCCC/c.670_672delGGG/p.G224delG	inside_[cds_in_exon_7]
-   left_align_gDNA=g.53703424_53703426delCCC;unaligned_gDNA=g.53703425_53703427d
-   elCCC;left_align_cDNA=c.667_669delGGG;unalign_cDNA=c.669_671delGGG;CSQN=InFra
-   meDeletion;left_align_protein=p.G223delG;unalign_protein=p.G223delG;source=CC
+   CSQN=InFrameDeletion;left_align_gDNA=g.53703424_53703426delCCC;unaligned_gDNA
+   =g.53703425_53703427delCCC;left_align_cDNA=c.667_669delGGG;unalign_cDNA=c.669
+   _671delGGG;left_align_protein=p.G223delG;unalign_protein=p.G223delG;source=CC
    DS
 ```
 Note the difference between left and right-aligned identifiers on both protein level and cDNA level.
@@ -174,19 +173,19 @@ outputs
 ```text
 chr2:g.234183372_234183383del	CCDS2502 (protein_coding)	ATG16L1	+
    chr2:g.234183372_234183383del12/c.845_856del12/p.H282_G286delinsR	inside_[cds_in_exon_8]
-   left_align_gDNA=g.234183372_234183383del12;unaligned_gDNA=g.234183372_2341833
-   83del12;left_align_cDNA=c.845_856del12;unalign_cDNA=c.845_856del12;CSQN=Misse
-   nse;source=CCDS
+   CSQN=Missense;left_align_gDNA=g.234183372_234183383del12;unaligned_gDNA=g.234
+   183372_234183383del12;left_align_cDNA=c.845_856del12;unalign_cDNA=c.845_856de
+   l12;source=CCDS
 chr2:g.234183372_234183383del	CCDS2503 (protein_coding)	ATG16L1	+
    chr2:g.234183372_234183383del12/c.902_913del12/p.H301_G305delinsR	inside_[cds_in_exon_9]
-   left_align_gDNA=g.234183372_234183383del12;unaligned_gDNA=g.234183372_2341833
-   83del12;left_align_cDNA=c.902_913del12;unalign_cDNA=c.902_913del12;CSQN=Misse
-   nse;source=CCDS
+   CSQN=Missense;left_align_gDNA=g.234183372_234183383del12;unaligned_gDNA=g.234
+   183372_234183383del12;left_align_cDNA=c.902_913del12;unalign_cDNA=c.902_913de
+   l12;source=CCDS
 chr2:g.234183372_234183383del	CCDS54438 (protein_coding)	ATG16L1	+
    chr2:g.234183372_234183383del12/c.413_424del12/p.H138_G142delinsR	inside_[cds_in_exon_5]
-   left_align_gDNA=g.234183372_234183383del12;unaligned_gDNA=g.234183372_2341833
-   83del12;left_align_cDNA=c.413_424del12;unalign_cDNA=c.413_424del12;CSQN=Misse
-   nse;source=CCDS
+   CSQN=Missense;left_align_gDNA=g.234183372_234183383del12;unaligned_gDNA=g.234
+   183372_234183383del12;left_align_cDNA=c.413_424del12;unalign_cDNA=c.413_424de
+   l12;source=CCDS
 ```
 
 ### Control the length of reference deletion
@@ -199,9 +198,9 @@ outputs
 ```text
 chr14:g.101347000_101347023del	ENST00000534062 (protein_coding)	RTL1	-
    chr14:g.101347000_101347023del24/c.4074+29_4074+52del24/.	inside_[3-UTR;noncoding_exon_1]
-   left_align_gDNA=g.101347000_101347023del24;unaligned_gDNA=g.101347000_1013470
-   23del24;left_align_cDNA=c.4074+29_4074+52del24;unalign_cDNA=c.4074del24;alias
-   es=ENSP00000435342;source=Ensembl
+   CSQN=3-UTRDeletion;left_align_gDNA=g.101347000_101347023del24;unaligned_gDNA=
+   g.101347000_101347023del24;left_align_cDNA=c.4074+29_4074+52del24;unalign_cDN
+   A=c.4074del24;aliases=ENSP00000435342;source=Ensembl
 ```
 where the deletion sequence is reduced to its length (24). The `--seqmax` option changes the length threshold (default:10) when this behavior occur. When `--seqmax` is given a negative number, the threshold is lifted such that the reference sequence is always reported regardless of its length, i.e.,
 ```bash
@@ -211,10 +210,10 @@ outputs the full reference sequence:
 ```text
 chr14:g.101347000_101347023del	ENST00000534062 (protein_coding)	RTL1	-
    chr14:g.101347000_101347023delTTGGGGTGAGAAATAGAGGGGACT/c.4074+29_4074+52delAGTCCCCTCTATTTCTCACCCCAA/.	inside_[3-UTR;noncoding_exon_1]
-   left_align_gDNA=g.101347000_101347023delTTGGGGTGAGAAATAGAGGGGACT;unaligned_gD
-   NA=g.101347000_101347023delTTGGGGTGAGAAATAGAGGGGACT;left_align_cDNA=c.4074+29
-   _4074+52delAGTCCCCTCTATTTCTCACCCCAA;unalign_cDNA=c.4074delAGTCCCCTCTATTTCTCAC
-   CCCAA;aliases=ENSP00000435342;source=Ensembl
+   CSQN=3-UTRDeletion;left_align_gDNA=g.101347000_101347023delTTGGGGTGAGAAATAGAG
+   GGGACT;unaligned_gDNA=g.101347000_101347023delTTGGGGTGAGAAATAGAGGGGACT;left_a
+   lign_cDNA=c.4074+29_4074+52delAGTCCCCTCTATTTCTCACCCCAA;unalign_cDNA=c.4074del
+   AGTCCCCTCTATTTCTCACCCCAA;aliases=ENSP00000435342;source=Ensembl
 ```
 
 ## Insertions
@@ -226,10 +225,10 @@ $ transvar ganno -i 'chr2:g.69741762_69741763insTGC' --ccds
 outputs
 ```text
 chr2:g.69741762_69741763insTGC	CCDS1893 (protein_coding)	AAK1	-
-   chr2:g.69741780_69741782dupCTG/c.1614_1616dupGCA/p.Q546dupQ	cds_in_exon_12
-   left_align_gDNA=g.69741762_69741763insTGC;unalign_gDNA=g.69741762_69741763ins
-   TGC;insertion_gDNA=CTG;left_align_cDNA=c.1596_1597insCAG;unalign_cDNA=c.1614_
-   1616dupGCA;insertion_cDNA=GCA;CSQN=InFrameInsertion;left_align_protein=p.Y532
+   chr2:g.69741780_69741782dupCTG/c.1614_1616dupGCA/p.Q546dupQ	inside_[cds_in_exon_12]
+   CSQN=InFrameInsertion;left_align_gDNA=g.69741762_69741763insTGC;unalign_gDNA=
+   g.69741762_69741763insTGC;insertion_gDNA=CTG;left_align_cDNA=c.1596_1597insCA
+   G;unalign_cDNA=c.1614_1616dupGCA;insertion_cDNA=GCA;left_align_protein=p.Y532
    _Q533insQ;unalign_protein=p.Q539dupQ;phase=2;source=CCDS
 ```
 Note the proper right-alignment of protein level insertion Q. The left-aligned identifier is also given in the `LEFTALN` field.
@@ -241,10 +240,10 @@ $ transvar ganno -i 'chr7:g.121753754_121753755insCA' --ccds
 outputs
 ```text
 chr7:g.121753754_121753755insCA	CCDS5783 (protein_coding)	AASS	-
-   chr7:g.121753754_121753755insCA/c.1064_1065insGT/p.I355Mfs*10	cds_in_exon_9
-   left_align_gDNA=g.121753753_121753754insAC;unalign_gDNA=g.121753754_121753755
-   insCA;insertion_gDNA=CA;left_align_cDNA=c.1063_1064insTG;unalign_cDNA=c.1063_
-   1064insTG;insertion_cDNA=GT;CSQN=Frameshift;source=CCDS
+   chr7:g.121753754_121753755insCA/c.1064_1065insGT/p.I355Mfs*10	inside_[cds_in_exon_9]
+   CSQN=Frameshift;left_align_gDNA=g.121753753_121753754insAC;unalign_gDNA=g.121
+   753754_121753755insCA;insertion_gDNA=CA;left_align_cDNA=c.1063_1064insTG;unal
+   ign_cDNA=c.1063_1064insTG;insertion_cDNA=GT;source=CCDS
 ```
 
 ```bash
@@ -253,10 +252,10 @@ $ transvar ganno -i 'chr17:g.79093270_79093271insGGGCGT' --ccds
 outputs
 ```text
 chr17:g.79093270_79093271insGGGCGT	CCDS45807 (protein_coding)	AATK	-
-   chr17:g.79093282_79093287dupTGGGCG/c.3988_3993dupACGCCC/p.T1330_P1331dupTP	cds_in_exon_13
-   left_align_gDNA=g.79093270_79093271insGGGCGT;unalign_gDNA=g.79093270_79093271
-   insGGGCGT;insertion_gDNA=TGGGCG;left_align_cDNA=c.3976_3977insCGCCCA;unalign_
-   cDNA=c.3988_3993dupACGCCC;insertion_cDNA=ACGCCC;CSQN=InFrameInsertion;left_al
+   chr17:g.79093282_79093287dupTGGGCG/c.3988_3993dupACGCCC/p.T1330_P1331dupTP	inside_[cds_in_exon_13]
+   CSQN=InFrameInsertion;left_align_gDNA=g.79093270_79093271insGGGCGT;unalign_gD
+   NA=g.79093270_79093271insGGGCGT;insertion_gDNA=TGGGCG;left_align_cDNA=c.3976_
+   3977insCGCCCA;unalign_cDNA=c.3988_3993dupACGCCC;insertion_cDNA=ACGCCC;left_al
    ign_protein=p.A1326_P1327insPT;unalign_protein=p.T1330_P1331dupTP;phase=0;sou
    rce=CCDS
 ```
@@ -269,10 +268,10 @@ $ transvar ganno -i 'chr7:g.117230474_117230475insA' --ccds
 outputs
 ```text
 chr7:g.117230474_117230475insA	CCDS5773 (protein_coding)	CFTR	+
-   chr7:g.117230479dupA/c.1752dupA/p.E585Rfs*4	cds_in_exon_13
-   left_align_gDNA=g.117230474_117230475insA;unalign_gDNA=g.117230474_117230475i
-   nsA;insertion_gDNA=A;left_align_cDNA=c.1747_1748insA;unalign_cDNA=c.1747_1748
-   insA;insertion_cDNA=A;CSQN=Frameshift;source=CCDS
+   chr7:g.117230479dupA/c.1752dupA/p.E585Rfs*4	inside_[cds_in_exon_13]
+   CSQN=Frameshift;left_align_gDNA=g.117230474_117230475insA;unalign_gDNA=g.1172
+   30474_117230475insA;insertion_gDNA=A;left_align_cDNA=c.1747_1748insA;unalign_
+   cDNA=c.1747_1748insA;insertion_cDNA=A;source=CCDS
 ```
 Notice the right alignment of cDNA level insertion and the left alignment reported as additional information.
 
@@ -282,10 +281,10 @@ $ transvar ganno -i 'chr12:g.109702119_109702120insACC' --ccds
 ```
 ```text
 chr12:g.109702119_109702120insACC	CCDS31898 (protein_coding)	ACACB	+
-   chr12:g.109702119_109702120insACC/c.6870_6871insACC/p.Y2290_H2291insT	cds_in_exon_49
-   left_align_gDNA=g.109702118_109702119insCAC;unalign_gDNA=g.109702119_10970212
-   0insACC;insertion_gDNA=ACC;left_align_cDNA=c.6869_6870insCAC;unalign_cDNA=c.6
-   870_6871insACC;insertion_cDNA=ACC;CSQN=InFrameInsertion;left_align_protein=p.
+   chr12:g.109702119_109702120insACC/c.6870_6871insACC/p.Y2290_H2291insT	inside_[cds_in_exon_49]
+   CSQN=InFrameInsertion;left_align_gDNA=g.109702118_109702119insCAC;unalign_gDN
+   A=g.109702119_109702120insACC;insertion_gDNA=ACC;left_align_cDNA=c.6869_6870i
+   nsCAC;unalign_cDNA=c.6870_6871insACC;insertion_cDNA=ACC;left_align_protein=p.
    Y2290_H2291insT;unalign_protein=p.Y2290_H2291insT;phase=0;source=CCDS
 ```
 
@@ -297,10 +296,10 @@ $ transvar ganno -i 'chr10:g.27329002_27329002delinsAT' --ccds
 ```
 ```text
 chr10:g.27329002_27329002delinsAT	CCDS41499 (protein_coding)	ANKRD26	-
-   chr10:g.27329009dupT/c.2266dupA/p.M756Nfs*6	cds_in_exon_21
-   left_align_gDNA=g.27329002_27329003insT;unalign_gDNA=g.27329002_27329003insT;
-   insertion_gDNA=T;left_align_cDNA=c.2259_2260insA;unalign_cDNA=c.2266dupA;inse
-   rtion_cDNA=A;CSQN=Frameshift;source=CCDS
+   chr10:g.27329009dupT/c.2266dupA/p.M756Nfs*6	inside_[cds_in_exon_21]
+   CSQN=Frameshift;left_align_gDNA=g.27329002_27329003insT;unalign_gDNA=g.273290
+   02_27329003insT;insertion_gDNA=T;left_align_cDNA=c.2259_2260insA;unalign_cDNA
+   =c.2266dupA;insertion_cDNA=A;source=CCDS
 ```
 
 A block-substitution that is in-frame,
@@ -310,13 +309,13 @@ $ transvar ganno -i 'chr10:g.52595929_52595930delinsAA' --ccds
 ```text
 chr10:g.52595929_52595930delinsAA	CCDS7243 (protein_coding)	A1CF	-
    chr10:g.52595929_52595930delinsAA/c.532_533delinsTT/p.P178L	inside_[cds_in_exon_4]
-   codon_cDNA=532-533-534;CSQN=Missense;source=CCDS
+   CSQN=Missense;codon_cDNA=532-533-534;source=CCDS
 chr10:g.52595929_52595930delinsAA	CCDS7241 (protein_coding)	A1CF	-
    chr10:g.52595929_52595930delinsAA/c.508_509delinsTT/p.P170L	inside_[cds_in_exon_4]
-   codon_cDNA=508-509-510;CSQN=Missense;source=CCDS
+   CSQN=Missense;codon_cDNA=508-509-510;source=CCDS
 chr10:g.52595929_52595930delinsAA	CCDS7242 (protein_coding)	A1CF	-
    chr10:g.52595929_52595930delinsAA/c.508_509delinsTT/p.P170L	inside_[cds_in_exon_4]
-   codon_cDNA=508-509-510;CSQN=Missense;source=CCDS
+   CSQN=Missense;codon_cDNA=508-509-510;source=CCDS
 ```
 
 ## Annotate promoter region
@@ -378,17 +377,17 @@ $ transvar ganno -i 'chr2:25564781G>T' --refseq
 results in a UTR-containing CSQN field
 ```text
 chr2:25564781G>T	NM_022552 (protein_coding)	DNMT3A	-
-   chr2:g.25564781G>T/c.1-27928C>A/.	5-UTR;noncoding_exon_1
-   CSQN=5-UTR;dbxref=GeneID:1788,HGNC:2978,HPRD:04141,MIM:602769;aliases=NP_0720
-   46;source=RefSeq
+   chr2:g.25564781G>T/c.1-27928C>A/.	inside_[5-UTR;noncoding_exon_1]
+   CSQN=5-UTRSNV;dbxref=GeneID:1788,HGNC:2978,HPRD:04141,MIM:602769;aliases=NP_0
+   72046;source=RefSeq
 chr2:25564781G>T	NM_175629 (protein_coding)	DNMT3A	-
-   chr2:g.25564781G>T/c.1-27928C>A/.	5-UTR;intron_between_exon_1_and_2
-   CSQN=Intronic;dbxref=GeneID:1788,HGNC:2978,HPRD:04141,MIM:602769;aliases=NP_7
-   83328;source=RefSeq
+   chr2:g.25564781G>T/c.1-27928C>A/.	inside_[5-UTR;intron_between_exon_1_and_2]
+   CSQN=IntronicSNV;dbxref=GeneID:1788,HGNC:2978,HPRD:04141,MIM:602769;aliases=N
+   P_783328;source=RefSeq
 chr2:25564781G>T	NM_175630 (protein_coding)	DNMT3A	-
-   chr2:g.25564781G>T/c.1-27928C>A/.	5-UTR;intron_between_exon_1_and_2
-   CSQN=Intronic;dbxref=GeneID:1788,HGNC:2978,HPRD:04141,MIM:602769;aliases=NP_7
-   83329;source=RefSeq
+   chr2:g.25564781G>T/c.1-27928C>A/.	inside_[5-UTR;intron_between_exon_1_and_2]
+   CSQN=IntronicSNV;dbxref=GeneID:1788,HGNC:2978,HPRD:04141,MIM:602769;aliases=N
+   P_783329;source=RefSeq
 ```
 
 ## Annotate non-coding RNA

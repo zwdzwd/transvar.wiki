@@ -17,3 +17,12 @@ The consequence label is in the following alphabet:
 | IntergenicDeletion | Intergenic deletion |
 | IntergenicInsertion | Intergenic insertion |
 | IntergenicBlockSubstitution | Intergenic block substitution |
+| SpliceDonorDeletion | deletion occurs to splice donor |
+| SpliceAcceptorDeletion | deletion occurs to splice acceptor |
+| SpliceDonorSNV | single-nucleotide variation at splice donor |
+| SpliceAcceptorSNV | single-nucleotide variation at splice acceptor |
+| SpliceDonorBlockSubstitution | block substitution occurs at splice donor |
+| SpliceAcceptorBlockSubstitution | block substitution occurs at splice acceptor |
+| SpliceDonorInsertion | insertion at splice donor |
+| SpliceAcceptorInsertion | insertion at splice acceptor |
+

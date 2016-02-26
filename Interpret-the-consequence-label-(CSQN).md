@@ -4,6 +4,7 @@ The consequence label is in the following alphabet:
 
 | label | interpretation |
 |-------|----------------|
+| Synonymous | variation in protein-coding sequence results in the same protein sequence |
 | Missense | Single or multiple amino acid substitution to protein-coding gene |
 | Nonsense | Introduction of stop codon by single, multiple amino acid substitution or in-frame insertion |
 |--- Coding Start/Stop ---|-----|

@@ -26,7 +26,7 @@ ABCB11:c.1198-8C>A	CCDS46444 (protein_coding)	ABCB11	-
 ```
 
 
-## reverse annotation of cDNA region
+## cDNA region
 
 ```bash
 $ transvar canno --ccds -i 'ABCB11:c.1198-8_1202'
@@ -38,7 +38,7 @@ ABCB11:c.1198-8_1202	CCDS46444 (protein_coding)	ABCB11	-
    C2=acceptor_splice_site_on_exon_11_at_chr2:169833198_included;source=CCDS
 ```
 
-## reverse annotation of nucleotide insertion
+## cDNA-level insertion
 An insertion may result in: 1) a pure insertion of amino acids; 2) a block substitution of amino acids, when insertion occur after 1st or 2nd base in a codon; or 3) a frame-shift. Following HGVS nomenclature, TransVar labels the first different amino acid and the length of the peptide util stop codon, assuming no change in the splicing.
 
 Example: to annotate an **in-frame, in-phase insertion**,
@@ -159,7 +159,7 @@ ADAM33:c.991_992insC	CCDS13058 (protein_coding)	ADAM33	-
    chr20:3654144_affected;source=CCDS
 ```
 
-## reverse annotation of nucleotide deletion
+## cDNA level deletion
 Similar to insertions, deletion can be in-frame or frame-shift. The consequence of deletion to amino acid sequence may appear a simple deletion or a block substitution (in the case where in-frame deletion is out of phase, i.e., partially delete codons).
 
 Example: to annotate an **in-frame deletion**,
@@ -214,7 +214,7 @@ ABCB11:c.1198-8_1199delcactccagAA	CCDS46444 (protein_coding)	ABCB11	-
 ```
 
 
-## reverse annotation of nucleotide block substitution
+## cDNA-level block substitution
 
 Example: to annotate a block substitution in **coding region**,
 ```bash
@@ -265,7 +265,7 @@ A1CF:c.1459_1460+3delinsCC	CCDS7241 (protein_coding)	A1CF	-
 ```
 
 
-## reverse annotation of nucleotide duplication
+## cDNA-level duplication
 
 Duplication can be thought of as special insertion where the inserted sequence is identical to the sequence flanking the breakpoint.
 Similar to insertion, the annotation of duplication may possess alternative alignment.

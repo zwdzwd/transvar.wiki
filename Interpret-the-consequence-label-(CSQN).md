@@ -9,7 +9,7 @@ The consequence label is in the following alphabet:
 |-- Coding Start/Stop --|-----|
 | CdsStartLoss | Loss of coding start |
 | CdsStopLoss | Loss of coding stop |
-|-- Coding InDel --|-----|
+|-- Coding Insertion/Deletion --|-----|
 | Frameshift | frameshift mutation to a protein-coding gene |
 | InFrameDeletion | in-frame deletion to a protein-coding gene |
 | InFrameInsertion | in-frame insertion to a protein-coding gene |

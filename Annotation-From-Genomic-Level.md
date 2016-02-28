@@ -173,19 +173,19 @@ outputs
 ```text
 chr2:g.234183372_234183383del	CCDS2502 (protein_coding)	ATG16L1	+
    chr2:g.234183372_234183383del12/c.845_856del12/p.H282_G286delinsR	inside_[cds_in_exon_8]
-   CSQN=Missense;left_align_gDNA=g.234183372_234183383del12;unaligned_gDNA=g.234
-   183372_234183383del12;left_align_cDNA=c.845_856del12;unalign_cDNA=c.845_856de
-   l12;source=CCDS
+   CSQN=MultiAAMissense;left_align_gDNA=g.234183372_234183383del12;unaligned_gDN
+   A=g.234183372_234183383del12;left_align_cDNA=c.845_856del12;unalign_cDNA=c.84
+   5_856del12;source=CCDS
 chr2:g.234183372_234183383del	CCDS2503 (protein_coding)	ATG16L1	+
    chr2:g.234183372_234183383del12/c.902_913del12/p.H301_G305delinsR	inside_[cds_in_exon_9]
-   CSQN=Missense;left_align_gDNA=g.234183372_234183383del12;unaligned_gDNA=g.234
-   183372_234183383del12;left_align_cDNA=c.902_913del12;unalign_cDNA=c.902_913de
-   l12;source=CCDS
+   CSQN=MultiAAMissense;left_align_gDNA=g.234183372_234183383del12;unaligned_gDN
+   A=g.234183372_234183383del12;left_align_cDNA=c.902_913del12;unalign_cDNA=c.90
+   2_913del12;source=CCDS
 chr2:g.234183372_234183383del	CCDS54438 (protein_coding)	ATG16L1	+
    chr2:g.234183372_234183383del12/c.413_424del12/p.H138_G142delinsR	inside_[cds_in_exon_5]
-   CSQN=Missense;left_align_gDNA=g.234183372_234183383del12;unaligned_gDNA=g.234
-   183372_234183383del12;left_align_cDNA=c.413_424del12;unalign_cDNA=c.413_424de
-   l12;source=CCDS
+   CSQN=MultiAAMissense;left_align_gDNA=g.234183372_234183383del12;unaligned_gDN
+   A=g.234183372_234183383del12;left_align_cDNA=c.413_424del12;unalign_cDNA=c.41
+   3_424del12;source=CCDS
 ```
 
 ### Control the length of reference sequence

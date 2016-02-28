@@ -116,7 +116,7 @@ $ transvar panno --ccds -i 'ABCC3:p.Y556_V557delinsRRR'
 ```text
 ABCC3:p.Y556_V557delinsRRR	CCDS32681 (protein_coding)	ABCC3	+
    chr17:g.48745254_48745259delinsAGGAGGAGG/c.1666_1671delinsAGGAGGAGG/p.Y556_V557delinsRRR	inside_[cds_in_exon_13]
-   CSQN=Missense;imprecise;source=CCDS
+   CSQN=MultiAAMissense;imprecise;source=CCDS
 ```
 
 ## Frame-shift variants

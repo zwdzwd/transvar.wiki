@@ -32,8 +32,7 @@ chr20:g.645097_645111GGGCGTACCCTGGAG>GGGCTACCCAGGAG	CCDS13006 (protein_coding)	S
    _align_cDNA=c.138delC;unalign_cDNA=c.138delC;source=CCDS
 chr20:g.645097_645111GGGCGTACCCTGGAG>GGGCTACCCAGGAG	CCDS13006 (protein_coding)	SCRT2	-
    chr20:g.645107T>A/c.134-2A>T/.	inside_[intron_between_exon_1_and_2]
-   CSQN=SpliceAcceptorSNV;Acceptor_splice_site_of_exon_1_at_chr20:645106;source=
-   CCDS
+   CSQN=SpliceAcceptorSNV;C2=SpliceAcceptorOfExon1_At_chr20:645106;source=CCDS
 ```
 
 insertion + snv
@@ -48,8 +47,7 @@ chr20:g.645097_645111GGGCGTACCCTGGAG>GGGCGATACCCAGGAG	CCDS13006 (protein_coding)
    insT;insertion_cDNA=T;source=CCDS
 chr20:g.645097_645111GGGCGTACCCTGGAG>GGGCGATACCCAGGAG	CCDS13006 (protein_coding)	SCRT2	-
    chr20:g.645107T>A/c.134-2A>T/.	inside_[intron_between_exon_1_and_2]
-   CSQN=SpliceAcceptorSNV;Acceptor_splice_site_of_exon_1_at_chr20:645106;source=
-   CCDS
+   CSQN=SpliceAcceptorSNV;C2=SpliceAcceptorOfExon1_At_chr20:645106;source=CCDS
 ```
 
 snv + snv
@@ -62,8 +60,7 @@ chr20:g.645097_645111GGGCGTACCCTGGAG>GTGCGTACCCAGGAG	CCDS13006 (protein_coding)	
    CSQN=Synonymous;codon_pos=645098-645099-645100;ref_codon_seq=GCC;source=CCDS
 chr20:g.645097_645111GGGCGTACCCTGGAG>GTGCGTACCCAGGAG	CCDS13006 (protein_coding)	SCRT2	-
    chr20:g.645107T>A/c.134-2A>T/.	inside_[intron_between_exon_1_and_2]
-   CSQN=SpliceAcceptorSNV;Acceptor_splice_site_of_exon_1_at_chr20:645106;source=
-   CCDS
+   CSQN=SpliceAcceptorSNV;C2=SpliceAcceptorOfExon1_At_chr20:645106;source=CCDS
 ```
 
 snv + insertion + snv
@@ -81,7 +78,6 @@ chr20:g.645097_645111GGGCGTACCCTGGAG>GTGCGATACCCAGGAG	CCDS13006 (protein_coding)
    insT;insertion_cDNA=T;source=CCDS
 chr20:g.645097_645111GGGCGTACCCTGGAG>GTGCGATACCCAGGAG	CCDS13006 (protein_coding)	SCRT2	-
    chr20:g.645107T>A/c.134-2A>T/.	inside_[intron_between_exon_1_and_2]
-   CSQN=SpliceAcceptorSNV;Acceptor_splice_site_of_exon_1_at_chr20:645106;source=
-   CCDS
+   CSQN=SpliceAcceptorSNV;C2=SpliceAcceptorOfExon1_At_chr20:645106;source=CCDS
 ```
 

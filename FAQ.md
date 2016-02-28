@@ -72,8 +72,7 @@ chr20:g.645097_645111delinsGTGCGATACCCAGGAG	CCDS13006 (protein_coding)	SCRT2	-
    insT;insertion_cDNA=T;source=CCDS
 chr20:g.645097_645111delinsGTGCGATACCCAGGAG	CCDS13006 (protein_coding)	SCRT2	-
    chr20:g.645107T>A/c.134-2A>T/.	inside_[intron_between_exon_1_and_2]
-   CSQN=SpliceAcceptorSNV;Acceptor_splice_site_of_exon_1_at_chr20:645106;source=
-   CCDS
+   CSQN=SpliceAcceptorSNV;C2=SpliceAcceptorOfExon1_At_chr20:645106;source=CCDS
 ```
 
 ## How to use 3-letter code instead of 1-letter code for protein?

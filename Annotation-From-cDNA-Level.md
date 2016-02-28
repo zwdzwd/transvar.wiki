@@ -182,9 +182,9 @@ $ transvar canno --ccds -i 'ABHD15:c.431_433delGTG'
 ```text
 ABHD15:c.431_433delGTG	CCDS32602 (protein_coding)	ABHD15	-
    chr17:g.27893552_27893554delCAC/c.431_433delGTG/p.C144_V145delinsF	inside_[cds_in_exon_1]
-   CSQN=Missense;left_align_gDNA=g.27893552_27893554delCAC;unaligned_gDNA=g.2789
-   3552_27893554delCAC;left_align_cDNA=c.431_433delGTG;unalign_cDNA=c.431_433del
-   GTG;deletion_gDNA=CAC;deletion_cDNA=GTG;source=CCDS
+   CSQN=MultiAAMissense;left_align_gDNA=g.27893552_27893554delCAC;unaligned_gDNA
+   =g.27893552_27893554delCAC;left_align_cDNA=c.431_433delGTG;unalign_cDNA=c.431
+   _433delGTG;deletion_gDNA=CAC;deletion_cDNA=GTG;source=CCDS
 ```
 
 Example: to annotate a **frame-shift deletion**,

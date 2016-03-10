@@ -81,3 +81,47 @@ chr20:g.645097_645111GGGCGTACCCTGGAG>GTGCGATACCCAGGAG	CCDS13006 (protein_coding)
    CSQN=SpliceAcceptorSNV;C2=SpliceAcceptorOfExon1_At_chr20:645106;source=CCDS
 ```
 
+### test reduction format relaxation
+
+Frameshift without first alternative allele or termination length
+```Shell
+$ transvar panno -i 'APC:p.I1557fs' --ccds
+```
+```text
+APC:p.I1557fs	CCDS4107 (protein_coding)	APC	+
+   chr5:g.112175959_112175960/c.4669_4668/p.I1557fs	inside_[cds_in_exon_15]
+   CSQN=Frameshift;imprecise;source=CCDS
+```
+
+Frameshift with first alternative allele (a *) but no termination length
+```Shell
+$ transvar panno -i 'APC:p.I1557*fs' --ccds
+```
+```text
+APC:p.I1557*fs	CCDS4107 (protein_coding)	APC	+
+   chr5:g.112175960_112175962delATTinsTAA/c.4669_4671delATTinsTAA/p.I1557*	inside_[cds_in_exon_15]
+   CSQN=Nonsense;reference_codon=ATT;candidate_codons=TAA,TAG,TGA;candidate_mnv_
+   variants=chr5:g.112175960_112175962delATTinsTAG,chr5:g.112175960_112175962del
+   ATTinsTGA;source=CCDS
+```
+
+Frameshift with termination length but no first alternative allele 
+```Shell
+$ transvar panno -i 'APC:p.I1557fs*3' --ccds
+```
+```text
+APC:p.I1557fs*3	CCDS4107 (protein_coding)	APC	+
+   chr5:g.112175961_112175962delTT/c.4670_4671delTT/p.I1557fs*3	inside_[cds_in_exon_15]
+   CSQN=Frameshift;left_align_cDNA=c.4670_4671delTT;left_align_gDNA=g.112175961_
+   112175962delTT;source=CCDS
+```
+
+Frameshift with first alternative allele but no termination length
+```Shell
+$ transvar panno -i 'APC:p.I1557Efs' --ccds
+```
+```text
+APC:p.I1557Efs	CCDS4107 (protein_coding)	APC	+
+   chr5:g.112175959_112175960/c.4669_4668/p.I1557Efs	inside_[cds_in_exon_15]
+   CSQN=Frameshift;imprecise;source=CCDS
+```

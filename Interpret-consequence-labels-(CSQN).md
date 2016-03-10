@@ -34,4 +34,5 @@ The consequence label is in the following alphabet:
 | SpliceAcceptorBlockSubstitution | Block substitution occurs at splice acceptor |
 | SpliceDonorInsertion | Insertion at splice donor |
 | SpliceAcceptorInsertion | Insertion at splice acceptor |
-
+|--- Others ---|-----|
+| Unclassified | Unclassified due to mostly mal-formated input |

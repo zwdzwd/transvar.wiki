@@ -158,6 +158,19 @@ AASS:p.I355Mfs*10	CCDS5783 (protein_coding)	AASS	-
    1064_1065insGT/g.121753753_121753754insAC/c.1063_1064insTG;source=CCDS
 ```
 
+When the alternative becomes a stop codon, frameshift mutation becomes a nonsense mutation:
+```bash
+$ transvar panno -i 'APC:p.I1557*fs*3' --ccds
+```
+returns a nonsense mutation
+```text
+APC:p.I1557*fs*3	CCDS4107 (protein_coding)	APC	+
+   chr5:g.112175960_112175962delATTinsTAA/c.4669_4671delATTinsTAA/p.I1557*	inside_[cds_in_exon_15]
+   CSQN=Nonsense;reference_codon=ATT;candidate_codons=TAA,TAG,TGA;candidate_mnv_
+   variants=chr5:g.112175960_112175962delATTinsTAG,chr5:g.112175960_112175962del
+   ATTinsTGA;source=CCDS
+```
+
 ## Whole transcript
 
 TransVar provides an easy way to investigate a whole transcript by supplying the gene id.

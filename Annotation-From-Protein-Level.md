@@ -85,6 +85,20 @@ ACSL4:p.R133R	CCDS14548 (protein_coding)	ACSL4	-
 ```
 In those cases, TransVar prioritizes all the candidate base changes by minimizing the edit distance between the reference codon sequence and the target codon sequence. One of the optimal base changes is arbitrarily chosen as the default and all the candidates are included in the appended `CddMuts` entry.
 
+### Ambiguous amino acid code
+TransVar instantiates input of ambiguous amino acid code such as ('B', for "Asx", which stands for "Asp" or "Asn") to more specific amino acid. Even if the reference amino acid is a subset of the ambiguous alternative amino acid, TransVar assume a mutation on the nucleotide level (can still deduce synonymous mutations):
+```bash
+$ transvar panno -i 'APC:p.D326B' --ccds
+```
+```text
+APC:p.D326B	CCDS4107 (protein_coding)	APC	+
+   chr5:g.112154705G>A/c.976G>A/p.D326N	inside_[cds_in_exon_9]
+   CSQN=Missense;reference_codon=GAT;candidate_codons=AAC,AAT,GAC;candidate_snv_
+   variants=chr5:g.112154707T>C;candidate_mnv_variants=chr5:g.112154705_11215470
+   7delGATinsAAC;source=CCDS
+```
+Here input alternative amino acids is B (D or N). After TransVar processing, a 'N' is derived (though a D is equally likely, as shown in the candidates).
+
 ## Insertion
 
 ```bash

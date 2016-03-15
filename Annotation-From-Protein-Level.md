@@ -33,13 +33,13 @@ P28222:p.146_148refDRY	CCDS4986 (protein_coding)	HTR1B	-
 ```
 One can also use wildcard `x` (lowercase) in the motif.
 ```bash
-$ transvar panno -i 'HTR1B:p.365_369refNPxxY' --ccds
+$ transvar panno -i 'HTR1B:p.365_369refNPxxY' --ccds --seqmax 30
 ```
 ```text
 HTR1B:p.365_369refNPxxY	CCDS4986 (protein_coding)	HTR1B	-
    chr6:g.78172014_78172028/c.1093_1107/p.N365_Y369	inside_[cds_in_exon_1]
-   protein_sequence=NPIIY;cDNA_sequence=AAC..TAT;gDNA_sequence=ATA..GTT;source=C
-   CDS
+   protein_sequence=NPIIY;cDNA_sequence=AACCCCATAATCTAT;gDNA_sequence=ATAGATTATG
+   GGGTT;source=CCDS
 ```
 
 ## Protein range
@@ -138,11 +138,74 @@ ABCC3:p.Y556_V557delinsRRR	CCDS32681 (protein_coding)	ABCC3	+
 ```bash
 $ transvar panno --ccds -i 'A1BG:p.G132fs*2'
 ```
+The `candidate` field shows the right-aligned genomic, right-aligned cDNA, left-aligned genomic and left-aligned cDNA identifiers separated by `/`.
 ```text
 A1BG:p.G132fs*2	CCDS12976 (protein_coding)	A1BG	-
    chr19:g.58863868delC/c.395delG/p.G132fs*2	inside_[cds_in_exon_4]
    CSQN=Frameshift;left_align_cDNA=c.394delG;left_align_gDNA=g.58863867delC;cand
    idates=g.58863873delG/c.393delC/g.58863869delG/c.389delC;source=CCDS
+```
+
+Frameshift variants can be difficult since there might be too many valid underlying nucleotide variants. 
+Suppose we have a relatively long insertion,
+```bash
+$ transvar ganno -i 'chr11:g.32417908_32417909insACCGTACA' --ccds
+```
+```text
+chr11:g.32417908_32417909insACCGTACA	CCDS55750 (protein_coding)	WT1	-
+   chr11:g.32417908_32417909insACCGTACA/c.456_457insTGTACGGT/p.A153Cfs*70	inside_[cds_in_exon_6]
+   CSQN=Frameshift;left_align_gDNA=g.32417908_32417909insACCGTACA;unalign_gDNA=g
+   .32417908_32417909insACCGTACA;insertion_gDNA=ACCGTACA;left_align_cDNA=c.456_4
+   57insTGTACGGT;unalign_cDNA=c.456_457insTGTACGGT;insertion_cDNA=TGTACGGT;sourc
+   e=CCDS
+chr11:g.32417908_32417909insACCGTACA	CCDS55751 (protein_coding)	WT1	-
+   chr11:g.32417908_32417909insACCGTACA/c.507_508insTGTACGGT/p.A170Cfs*70	inside_[cds_in_exon_7]
+   CSQN=Frameshift;left_align_gDNA=g.32417908_32417909insACCGTACA;unalign_gDNA=g
+   .32417908_32417909insACCGTACA;insertion_gDNA=ACCGTACA;left_align_cDNA=c.507_5
+   08insTGTACGGT;unalign_cDNA=c.507_508insTGTACGGT;insertion_cDNA=TGTACGGT;sourc
+   e=CCDS
+chr11:g.32417908_32417909insACCGTACA	CCDS7878 (protein_coding)	WT1	-
+   chr11:g.32417908_32417909insACCGTACA/c.1143_1144insTGTACGGT/p.A382Cfs*70	inside_[cds_in_exon_7]
+   CSQN=Frameshift;left_align_gDNA=g.32417908_32417909insACCGTACA;unalign_gDNA=g
+   .32417908_32417909insACCGTACA;insertion_gDNA=ACCGTACA;left_align_cDNA=c.1143_
+   1144insTGTACGGT;unalign_cDNA=c.1143_1144insTGTACGGT;insertion_cDNA=TGTACGGT;s
+   ource=CCDS
+chr11:g.32417908_32417909insACCGTACA	CCDS44561 (protein_coding)	WT1	-
+   chr11:g.32417908_32417909insACCGTACA/c.1092_1093insTGTACGGT/p.A365Cfs*70	inside_[cds_in_exon_6]
+   CSQN=Frameshift;left_align_gDNA=g.32417908_32417909insACCGTACA;unalign_gDNA=g
+   .32417908_32417909insACCGTACA;insertion_gDNA=ACCGTACA;left_align_cDNA=c.1092_
+   1093insTGTACGGT;unalign_cDNA=c.1092_1093insTGTACGGT;insertion_cDNA=TGTACGGT;s
+   ource=CCDS
+chr11:g.32417908_32417909insACCGTACA	CCDS44562 (protein_coding)	WT1	-
+   chr11:g.32417908_32417909insACCGTACA/c.1143_1144insTGTACGGT/p.A382Cfs*70	inside_[cds_in_exon_7]
+   CSQN=Frameshift;left_align_gDNA=g.32417908_32417909insACCGTACA;unalign_gDNA=g
+   .32417908_32417909insACCGTACA;insertion_gDNA=ACCGTACA;left_align_cDNA=c.1143_
+   1144insTGTACGGT;unalign_cDNA=c.1143_1144insTGTACGGT;insertion_cDNA=TGTACGGT;s
+   ource=CCDS
+```
+But now suppose we only know its protein identifier and forget about the original identifier. Using `panno`, we can get roughly how the original identifier look like:
+```bash
+$ transvar panno -i 'WT1:p.A170Cfs*70' --ccds
+```
+would return more than 80 underlying variants. In this case the argument `--max-candidates` (default to 10) controls the maximum number of candidates output.
+```text
+WT1:p.A170Cfs*70	CCDS55751 (protein_coding)	WT1	-
+   chr11:g.32417908_32417909insAANNNACA/c.507_508insTGTNNNTT/p.A170Cfs*70	inside_[cds_in_exons_[7,8,9]]
+   CSQN=Frameshift;left_align_cDNA=c.507_508insTGTNNNTT;left_align_gDNA=g.324179
+   08_32417909insAANNNACA;candidates=g.32417908_32417909insAANNNGCA/c.507_508ins
+   TGCNNNTT/g.32417908_32417909insAANNNGCA/c.507_508insTGCNNNTT,g.32417908_32417
+   909insACNNNACA/c.507_508insTGTNNNGT/g.32417908_32417909insACNNNACA/c.507_508i
+   nsTGTNNNGT,g.32417908_32417909insACNNNGCA/c.507_508insTGCNNNGT/g.32417908_324
+   17909insACNNNGCA/c.507_508insTGCNNNGT,g.32417908_32417909insAGNNNACA/c.507_50
+   8insTGTNNNCT/g.32417908_32417909insAGNNNACA/c.507_508insTGTNNNCT,g.32417908_3
+   2417909insAGNNNGCA/c.507_508insTGCNNNCT/g.32417908_32417909insAGNNNGCA/c.507_
+   508insTGCNNNCT,g.32417908_32417909insATNNNACA/c.507_508insTGTNNNAT/g.32417908
+   _32417909insATNNNACA/c.507_508insTGTNNNAT,g.32417908_32417909insATNNNGCA/c.50
+   7_508insTGCNNNAT/g.32417908_32417909insATNNNGCA/c.507_508insTGCNNNAT,g.324179
+   08_32417909insGANNNACA/c.507_508insTGTNNNTC/g.32417908_32417909insGANNNACA/c.
+   507_508insTGTNNNTC,g.32417908_32417909insGANNNGCA/c.507_508insTGCNNNTC/g.3241
+   7908_32417909insGANNNGCA/c.507_508insTGCNNNTC;78_CandidatesOmitted;source=CCD
+   S
 ```
 
 TransVar can also take protein identifiers such as  as input. For example,

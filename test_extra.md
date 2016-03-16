@@ -89,7 +89,7 @@ $ transvar panno -i 'APC:p.I1557fs' --ccds
 ```
 ```text
 APC:p.I1557fs	CCDS4107 (protein_coding)	APC	+
-   chr5:g.112175959_112175960/c.4669_4668/p.I1557fs	inside_[cds_in_exon_15]
+   chr5:g.(112175959_112175960)/c.(4669_4668)/p.I1557fs	inside_[cds_in_exon_15]
    CSQN=Frameshift;imprecise;source=CCDS
 ```
 
@@ -122,6 +122,6 @@ $ transvar panno -i 'APC:p.I1557Efs' --ccds
 ```
 ```text
 APC:p.I1557Efs	CCDS4107 (protein_coding)	APC	+
-   chr5:g.112175959_112175960/c.4669_4668/p.I1557Efs	inside_[cds_in_exon_15]
+   chr5:g.(112175959_112175960)/c.(4669_4668)/p.I1557Efs	inside_[cds_in_exon_15]
    CSQN=Frameshift;imprecise;source=CCDS
 ```

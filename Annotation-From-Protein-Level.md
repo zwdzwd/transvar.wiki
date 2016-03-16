@@ -208,6 +208,13 @@ WT1:p.A170Cfs*70	CCDS55751 (protein_coding)	WT1	-
    S
 ```
 
+Sometimes the alternative amino acid can be missing
+```bash
+$ transvar panno -i ADAMTSL1:p.I396fs*30 --ccds
+```
+```
+```
+
 TransVar can also take protein identifiers such as  as input. For example,
 ```bash
 $ transvar panno --refseq -i 'NP_006266.2:p.G240Afs*50'

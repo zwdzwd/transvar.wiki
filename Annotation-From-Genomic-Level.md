@@ -200,7 +200,7 @@ chr14:g.101347000_101347023del	ENST00000534062 (protein_coding)	RTL1	-
    chr14:g.101347000_101347023del24/c.4074+29_4074+52del24/.	inside_[3-UTR;noncoding_exon_1]
    CSQN=3-UTRDeletion;left_align_gDNA=g.101347000_101347023del24;unaligned_gDNA=
    g.101347000_101347023del24;left_align_cDNA=c.4074+29_4074+52del24;unalign_cDN
-   A=c.4074del24;aliases=ENSP00000435342;source=Ensembl
+   A=c.4074+29_4074+52del24;aliases=ENSP00000435342;source=Ensembl
 ```
 where the deletion sequence is reduced to its length (`del24`). The `--seqmax` option changes the length threshold (default:10) when this behavior occur. When `--seqmax` is given a negative number, the threshold is lifted such that the reference sequence is always reported regardless of its length, i.e.,
 ```bash
@@ -212,8 +212,8 @@ chr14:g.101347000_101347023del	ENST00000534062 (protein_coding)	RTL1	-
    chr14:g.101347000_101347023delTTGGGGTGAGAAATAGAGGGGACT/c.4074+29_4074+52delAGTCCCCTCTATTTCTCACCCCAA/.	inside_[3-UTR;noncoding_exon_1]
    CSQN=3-UTRDeletion;left_align_gDNA=g.101347000_101347023delTTGGGGTGAGAAATAGAG
    GGGACT;unaligned_gDNA=g.101347000_101347023delTTGGGGTGAGAAATAGAGGGGACT;left_a
-   lign_cDNA=c.4074+29_4074+52delAGTCCCCTCTATTTCTCACCCCAA;unalign_cDNA=c.4074del
-   AGTCCCCTCTATTTCTCACCCCAA;aliases=ENSP00000435342;source=Ensembl
+   lign_cDNA=c.4074+29_4074+52delAGTCCCCTCTATTTCTCACCCCAA;unalign_cDNA=c.4074+29
+   _4074+52delAGTCCCCTCTATTTCTCACCCCAA;aliases=ENSP00000435342;source=Ensembl
 ```
 
 ## Insertions

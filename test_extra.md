@@ -6,9 +6,9 @@ $ transvar ganno -i 'chr1:54721del' --ccds
 ```text
 chr1:54721del	.	.	.
    chr1:g.54723delT/./.	inside_[intergenic_between_5'-telomere(54,721_bp)_and_OR4F5(14,370_bp_upstream)]
-   CSQN=IntergenicDeletion;left_align_gDNA=g.54721delT;unaligned_gDNA=g.54721del
-   T;dbsnp=rs750488165(chr1:54720CTTTCTTTCTTTCTTTCT>C),rs373430935(chr1:54720CT>
-   C),rs765718081(chr1:54720CTTTCT>C)
+   CSQN=IntergenicDeletion;dbsnp=rs750488165(chr1:54720CTTTCTTTCTTTCTTTCT>C),rs3
+   73430935(chr1:54720CT>C),rs765718081(chr1:54720CTTTCT>C);left_align_gDNA=g.54
+   721delT;unaligned_gDNA=g.54721delT
 ```
 
 check dbsnp

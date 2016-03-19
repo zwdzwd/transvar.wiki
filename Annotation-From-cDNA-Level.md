@@ -171,8 +171,8 @@ A4GNT:c.694_696delTTG	CCDS3097 (protein_coding)	A4GNT	-
    chr3:g.137843435_137843437delACA/c.694_696delTTG/p.L232delL	inside_[cds_in_exon_2]
    CSQN=InFrameDeletion;left_align_gDNA=g.137843433_137843435delCAA;unaligned_gD
    NA=g.137843433_137843435delCAA;left_align_cDNA=c.692_694delTGT;unalign_cDNA=c
-   .694_696delTTG;left_align_protein=p.L232delL;unalign_protein=p.L232delL;delet
-   ion_gDNA=ACA;deletion_cDNA=TTG;source=CCDS
+   .694_696delTTG;left_align_protein=p.L232delL;unalign_protein=p.L232delL;sourc
+   e=CCDS
 ```
 
 Example: to annotate a **in-frame, out-of-phase deletion**,
@@ -184,7 +184,7 @@ ABHD15:c.431_433delGTG	CCDS32602 (protein_coding)	ABHD15	-
    chr17:g.27893552_27893554delCAC/c.431_433delGTG/p.C144_V145delinsF	inside_[cds_in_exon_1]
    CSQN=MultiAAMissense;left_align_gDNA=g.27893552_27893554delCAC;unaligned_gDNA
    =g.27893552_27893554delCAC;left_align_cDNA=c.431_433delGTG;unalign_cDNA=c.431
-   _433delGTG;deletion_gDNA=CAC;deletion_cDNA=GTG;source=CCDS
+   _433delGTG;source=CCDS
 ```
 
 Example: to annotate a **frame-shift deletion**,
@@ -195,8 +195,7 @@ $ transvar canno --ccds -i 'AADACL3:c.374delG'
 AADACL3:c.374delG	CCDS41252 (protein_coding)	AADACL3	+
    chr1:g.12785494delG/c.374delG/p.C125Ffs*17	inside_[cds_in_exon_3]
    CSQN=Frameshift;left_align_gDNA=g.12785494delG;unaligned_gDNA=g.12785494delG;
-   left_align_cDNA=c.374delG;unalign_cDNA=c.374delG;deletion_gDNA=G;deletion_cDN
-   A=G;source=CCDS
+   left_align_cDNA=c.374delG;unalign_cDNA=c.374delG;source=CCDS
 ```
 
 Example: to annotate a **deletion that span from intronic to coding region**, protein prediction is suppressed due to loss of splice site.
@@ -209,8 +208,7 @@ ABCB11:c.1198-8_1199delcactccagAA	CCDS46444 (protein_coding)	ABCB11	-
    CSQN=SpliceAcceptorDeletion;left_align_gDNA=g.169833196_169833205delTTCTGGAGT
    G;unaligned_gDNA=g.169833196_169833205delTTCTGGAGTG;left_align_cDNA=c.1198-8_
    1199delCACTCCAGAA;unalign_cDNA=c.1198-8_1199delCACTCCAGAA;C2=acceptor_splice_
-   site_on_exon_11_at_chr2:169833198_lost;deletion_gDNA=TTCTGGAGTG;deletion_cDNA
-   =CACTCCAGAA;source=CCDS
+   site_on_exon_11_at_chr2:169833198_lost;source=CCDS
 ```
 
 

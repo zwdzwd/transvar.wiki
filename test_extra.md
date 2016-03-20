@@ -43,8 +43,7 @@ $ transvar ganno --ccds -i 'chr20:g.645097_645111GGGCGTACCCTGGAG>GGGCGATACCCAGGA
 chr20:g.645097_645111GGGCGTACCCTGGAG>GGGCGATACCCAGGAG	CCDS13006 (protein_coding)	SCRT2	-
    chr20:g.645101_645102insA/c.137_138insT/p.A47Rfs*350	inside_[cds_in_exon_2]
    CSQN=Frameshift;left_align_gDNA=g.645101_645102insA;unalign_gDNA=g.645101_645
-   102insA;insertion_gDNA=A;left_align_cDNA=c.137_138insT;unalign_cDNA=c.137_138
-   insT;insertion_cDNA=T;source=CCDS
+   102insA;left_align_cDNA=c.137_138insT;unalign_cDNA=c.137_138insT;source=CCDS
 chr20:g.645097_645111GGGCGTACCCTGGAG>GGGCGATACCCAGGAG	CCDS13006 (protein_coding)	SCRT2	-
    chr20:g.645107T>A/c.134-2A>T/.	inside_[intron_between_exon_1_and_2]
    CSQN=SpliceAcceptorSNV;C2=SpliceAcceptorOfExon1_At_chr20:645106;source=CCDS
@@ -74,8 +73,7 @@ chr20:g.645097_645111GGGCGTACCCTGGAG>GTGCGATACCCAGGAG	CCDS13006 (protein_coding)
 chr20:g.645097_645111GGGCGTACCCTGGAG>GTGCGATACCCAGGAG	CCDS13006 (protein_coding)	SCRT2	-
    chr20:g.645101_645102insA/c.137_138insT/p.A47Rfs*350	inside_[cds_in_exon_2]
    CSQN=Frameshift;left_align_gDNA=g.645101_645102insA;unalign_gDNA=g.645101_645
-   102insA;insertion_gDNA=A;left_align_cDNA=c.137_138insT;unalign_cDNA=c.137_138
-   insT;insertion_cDNA=T;source=CCDS
+   102insA;left_align_cDNA=c.137_138insT;unalign_cDNA=c.137_138insT;source=CCDS
 chr20:g.645097_645111GGGCGTACCCTGGAG>GTGCGATACCCAGGAG	CCDS13006 (protein_coding)	SCRT2	-
    chr20:g.645107T>A/c.134-2A>T/.	inside_[intron_between_exon_1_and_2]
    CSQN=SpliceAcceptorSNV;C2=SpliceAcceptorOfExon1_At_chr20:645106;source=CCDS

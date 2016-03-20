@@ -227,9 +227,9 @@ outputs
 chr2:g.69741762_69741763insTGC	CCDS1893 (protein_coding)	AAK1	-
    chr2:g.69741780_69741782dupCTG/c.1614_1616dupGCA/p.Q546dupQ	inside_[cds_in_exon_12]
    CSQN=InFrameInsertion;left_align_gDNA=g.69741762_69741763insTGC;unalign_gDNA=
-   g.69741762_69741763insTGC;insertion_gDNA=CTG;left_align_cDNA=c.1596_1597insCA
-   G;unalign_cDNA=c.1614_1616dupGCA;insertion_cDNA=GCA;left_align_protein=p.Y532
-   _Q533insQ;unalign_protein=p.Q539dupQ;phase=2;source=CCDS
+   g.69741762_69741763insTGC;left_align_cDNA=c.1596_1597insCAG;unalign_cDNA=c.16
+   14_1616dupGCA;left_align_protein=p.Y532_Q533insQ;unalign_protein=p.Q539dupQ;p
+   hase=2;source=CCDS
 ```
 Note the proper right-alignment of protein level insertion Q. The left-aligned identifier is also given in the `LEFTALN` field.
 
@@ -242,8 +242,8 @@ outputs
 chr7:g.121753754_121753755insCA	CCDS5783 (protein_coding)	AASS	-
    chr7:g.121753754_121753755insCA/c.1064_1065insGT/p.I355Mfs*10	inside_[cds_in_exon_9]
    CSQN=Frameshift;left_align_gDNA=g.121753753_121753754insAC;unalign_gDNA=g.121
-   753754_121753755insCA;insertion_gDNA=CA;left_align_cDNA=c.1063_1064insTG;unal
-   ign_cDNA=c.1063_1064insTG;insertion_cDNA=GT;source=CCDS
+   753754_121753755insCA;left_align_cDNA=c.1063_1064insTG;unalign_cDNA=c.1063_10
+   64insTG;source=CCDS
 ```
 
 ```bash
@@ -254,10 +254,9 @@ outputs
 chr17:g.79093270_79093271insGGGCGT	CCDS45807 (protein_coding)	AATK	-
    chr17:g.79093282_79093287dupTGGGCG/c.3988_3993dupACGCCC/p.T1330_P1331dupTP	inside_[cds_in_exon_13]
    CSQN=InFrameInsertion;left_align_gDNA=g.79093270_79093271insGGGCGT;unalign_gD
-   NA=g.79093270_79093271insGGGCGT;insertion_gDNA=TGGGCG;left_align_cDNA=c.3976_
-   3977insCGCCCA;unalign_cDNA=c.3988_3993dupACGCCC;insertion_cDNA=ACGCCC;left_al
-   ign_protein=p.A1326_P1327insPT;unalign_protein=p.T1330_P1331dupTP;phase=0;sou
-   rce=CCDS
+   NA=g.79093270_79093271insGGGCGT;left_align_cDNA=c.3976_3977insCGCCCA;unalign_
+   cDNA=c.3988_3993dupACGCCC;left_align_protein=p.A1326_P1327insPT;unalign_prote
+   in=p.T1330_P1331dupTP;phase=0;source=CCDS
 ```
 Notice the difference in the inserted sequence when left-alignment and right-alignment conventions are followed.
 
@@ -270,8 +269,8 @@ outputs
 chr7:g.117230474_117230475insA	CCDS5773 (protein_coding)	CFTR	+
    chr7:g.117230479dupA/c.1752dupA/p.E585Rfs*4	inside_[cds_in_exon_13]
    CSQN=Frameshift;left_align_gDNA=g.117230474_117230475insA;unalign_gDNA=g.1172
-   30474_117230475insA;insertion_gDNA=A;left_align_cDNA=c.1747_1748insA;unalign_
-   cDNA=c.1747_1748insA;insertion_cDNA=A;source=CCDS
+   30474_117230475insA;left_align_cDNA=c.1747_1748insA;unalign_cDNA=c.1747_1748i
+   nsA;source=CCDS
 ```
 Notice the right alignment of cDNA level insertion and the left alignment reported as additional information.
 
@@ -283,9 +282,9 @@ $ transvar ganno -i 'chr12:g.109702119_109702120insACC' --ccds
 chr12:g.109702119_109702120insACC	CCDS31898 (protein_coding)	ACACB	+
    chr12:g.109702119_109702120insACC/c.6870_6871insACC/p.Y2290_H2291insT	inside_[cds_in_exon_49]
    CSQN=InFrameInsertion;left_align_gDNA=g.109702118_109702119insCAC;unalign_gDN
-   A=g.109702119_109702120insACC;insertion_gDNA=ACC;left_align_cDNA=c.6869_6870i
-   nsCAC;unalign_cDNA=c.6870_6871insACC;insertion_cDNA=ACC;left_align_protein=p.
-   Y2290_H2291insT;unalign_protein=p.Y2290_H2291insT;phase=0;source=CCDS
+   A=g.109702119_109702120insACC;left_align_cDNA=c.6869_6870insCAC;unalign_cDNA=
+   c.6870_6871insACC;left_align_protein=p.Y2290_H2291insT;unalign_protein=p.Y229
+   0_H2291insT;phase=0;source=CCDS
 ```
 
 ## Block substitutions
@@ -298,8 +297,8 @@ $ transvar ganno -i 'chr10:g.27329002_27329002delinsAT' --ccds
 chr10:g.27329002_27329002delinsAT	CCDS41499 (protein_coding)	ANKRD26	-
    chr10:g.27329009dupT/c.2266dupA/p.M756Nfs*6	inside_[cds_in_exon_21]
    CSQN=Frameshift;left_align_gDNA=g.27329002_27329003insT;unalign_gDNA=g.273290
-   02_27329003insT;insertion_gDNA=T;left_align_cDNA=c.2259_2260insA;unalign_cDNA
-   =c.2266dupA;insertion_cDNA=A;source=CCDS
+   02_27329003insT;left_align_cDNA=c.2259_2260insA;unalign_cDNA=c.2266dupA;sourc
+   e=CCDS
 ```
 
 A block-substitution that is in-frame,

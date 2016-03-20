@@ -106,10 +106,11 @@ $ transvar panno --ccds -i 'AATK:p.P1331_A1332insTP'
 ```
 ```text
 AATK:p.P1331_A1332insTP	CCDS45807 (protein_coding)	AATK	-
-   chr17:g.(79093267ins6)/c.(3997_3991ins6)/p.T1330_P1331dupTP	inside_[cds_in_exon_13]
+   chr17:g.79093270_79093271insAGGTGT/c.3993_3994insACACCT/p.T1330_P1331dupTP	inside_[cds_in_exon_13]
    CSQN=InFrameInsertion;left_align_protein=p.A1326_P1327insPT;unalign_protein=p
-   .T1330_P1331dupTP;insertion_cDNA=ACACCT;insertion_gDNA=AGGTGT;imprecise;sourc
-   e=CCDS
+   .T1330_P1331dupTP;left_align_gDNA=g.79093270_79093271insAGGTGT;unalign_gDNA=g
+   .79093270_79093271insAGGTGT;left_align_cDNA=c.3993_3994insACACCT;unalign_cDNA
+   =c.3993_3994insACACCT;16_CandidatesOmitted;source=CCDS
 ```
 
 ## Deletion
@@ -132,7 +133,7 @@ $ transvar panno --ccds -i 'ABCC3:p.Y556_V557delinsRRR'
 ```text
 ABCC3:p.Y556_V557delinsRRR	CCDS32681 (protein_coding)	ABCC3	+
    chr17:g.48745254_48745259delinsAGGAGGAGG/c.1666_1671delinsAGGAGGAGG/p.Y556_V557delinsRRR	inside_[cds_in_exon_13]
-   CSQN=MultiAAMissense;imprecise;source=CCDS
+   CSQN=MultiAAMissense;216_CandidatesOmitted;source=CCDS
 ```
 
 ## Frame-shift variants
@@ -157,33 +158,28 @@ $ transvar ganno -i 'chr11:g.32417908_32417909insACCGTACA' --ccds
 chr11:g.32417908_32417909insACCGTACA	CCDS55750 (protein_coding)	WT1	-
    chr11:g.32417908_32417909insACCGTACA/c.456_457insTGTACGGT/p.A153Cfs*70	inside_[cds_in_exon_6]
    CSQN=Frameshift;left_align_gDNA=g.32417908_32417909insACCGTACA;unalign_gDNA=g
-   .32417908_32417909insACCGTACA;insertion_gDNA=ACCGTACA;left_align_cDNA=c.456_4
-   57insTGTACGGT;unalign_cDNA=c.456_457insTGTACGGT;insertion_cDNA=TGTACGGT;sourc
-   e=CCDS
+   .32417908_32417909insACCGTACA;left_align_cDNA=c.456_457insTGTACGGT;unalign_cD
+   NA=c.456_457insTGTACGGT;source=CCDS
 chr11:g.32417908_32417909insACCGTACA	CCDS55751 (protein_coding)	WT1	-
    chr11:g.32417908_32417909insACCGTACA/c.507_508insTGTACGGT/p.A170Cfs*70	inside_[cds_in_exon_7]
    CSQN=Frameshift;left_align_gDNA=g.32417908_32417909insACCGTACA;unalign_gDNA=g
-   .32417908_32417909insACCGTACA;insertion_gDNA=ACCGTACA;left_align_cDNA=c.507_5
-   08insTGTACGGT;unalign_cDNA=c.507_508insTGTACGGT;insertion_cDNA=TGTACGGT;sourc
-   e=CCDS
+   .32417908_32417909insACCGTACA;left_align_cDNA=c.507_508insTGTACGGT;unalign_cD
+   NA=c.507_508insTGTACGGT;source=CCDS
 chr11:g.32417908_32417909insACCGTACA	CCDS7878 (protein_coding)	WT1	-
    chr11:g.32417908_32417909insACCGTACA/c.1143_1144insTGTACGGT/p.A382Cfs*70	inside_[cds_in_exon_7]
    CSQN=Frameshift;left_align_gDNA=g.32417908_32417909insACCGTACA;unalign_gDNA=g
-   .32417908_32417909insACCGTACA;insertion_gDNA=ACCGTACA;left_align_cDNA=c.1143_
-   1144insTGTACGGT;unalign_cDNA=c.1143_1144insTGTACGGT;insertion_cDNA=TGTACGGT;s
-   ource=CCDS
+   .32417908_32417909insACCGTACA;left_align_cDNA=c.1143_1144insTGTACGGT;unalign_
+   cDNA=c.1143_1144insTGTACGGT;source=CCDS
 chr11:g.32417908_32417909insACCGTACA	CCDS44561 (protein_coding)	WT1	-
    chr11:g.32417908_32417909insACCGTACA/c.1092_1093insTGTACGGT/p.A365Cfs*70	inside_[cds_in_exon_6]
    CSQN=Frameshift;left_align_gDNA=g.32417908_32417909insACCGTACA;unalign_gDNA=g
-   .32417908_32417909insACCGTACA;insertion_gDNA=ACCGTACA;left_align_cDNA=c.1092_
-   1093insTGTACGGT;unalign_cDNA=c.1092_1093insTGTACGGT;insertion_cDNA=TGTACGGT;s
-   ource=CCDS
+   .32417908_32417909insACCGTACA;left_align_cDNA=c.1092_1093insTGTACGGT;unalign_
+   cDNA=c.1092_1093insTGTACGGT;source=CCDS
 chr11:g.32417908_32417909insACCGTACA	CCDS44562 (protein_coding)	WT1	-
    chr11:g.32417908_32417909insACCGTACA/c.1143_1144insTGTACGGT/p.A382Cfs*70	inside_[cds_in_exon_7]
    CSQN=Frameshift;left_align_gDNA=g.32417908_32417909insACCGTACA;unalign_gDNA=g
-   .32417908_32417909insACCGTACA;insertion_gDNA=ACCGTACA;left_align_cDNA=c.1143_
-   1144insTGTACGGT;unalign_cDNA=c.1143_1144insTGTACGGT;insertion_cDNA=TGTACGGT;s
-   ource=CCDS
+   .32417908_32417909insACCGTACA;left_align_cDNA=c.1143_1144insTGTACGGT;unalign_
+   cDNA=c.1143_1144insTGTACGGT;source=CCDS
 ```
 But now suppose we only know its protein identifier and forget about the original identifier. Using `panno`, we can get roughly how the original identifier look like:
 ```bash

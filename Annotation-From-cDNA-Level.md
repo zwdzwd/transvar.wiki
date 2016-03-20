@@ -49,24 +49,21 @@ $ transvar canno --ccds -i 'ACIN1:c.1932_1933insATTCAC'
 ACIN1:c.1932_1933insATTCAC	CCDS9587 (protein_coding)	ACIN1	-
    chr14:g.23548785_23548786insGTGAAT/c.1932_1933insATTCAC/p.R644_S645insIH	inside_[cds_in_exon_6]
    CSQN=InFrameInsertion;left_align_gDNA=g.23548785_23548786insGTGAAT;unalign_gD
-   NA=g.23548785_23548786insGTGAAT;insertion_gDNA=GTGAAT;left_align_cDNA=c.1932_
-   1933insATTCAC;unalign_cDNA=c.1932_1933insATTCAC;insertion_cDNA=ATTCAC;left_al
-   ign_protein=p.R644_S645insIH;unalign_protein=p.R644_S645insIH;phase=0;source=
-   CCDS
+   NA=g.23548785_23548786insGTGAAT;left_align_cDNA=c.1932_1933insATTCAC;unalign_
+   cDNA=c.1932_1933insATTCAC;left_align_protein=p.R644_S645insIH;unalign_protein
+   =p.R644_S645insIH;phase=0;source=CCDS
 ACIN1:c.1932_1933insATTCAC	CCDS53889 (protein_coding)	ACIN1	-
    chr14:g.23548157_23548158insGTGAAT/c.1932_1933insATTCAC/p.P644_V645insIH	inside_[cds_in_exon_6]
    CSQN=InFrameInsertion;left_align_gDNA=g.23548157_23548158insGTGAAT;unalign_gD
-   NA=g.23548157_23548158insGTGAAT;insertion_gDNA=GTGAAT;left_align_cDNA=c.1932_
-   1933insATTCAC;unalign_cDNA=c.1932_1933insATTCAC;insertion_cDNA=ATTCAC;left_al
-   ign_protein=p.P644_V645insIH;unalign_protein=p.P644_V645insIH;phase=0;source=
-   CCDS
+   NA=g.23548157_23548158insGTGAAT;left_align_cDNA=c.1932_1933insATTCAC;unalign_
+   cDNA=c.1932_1933insATTCAC;left_align_protein=p.P644_V645insIH;unalign_protein
+   =p.P644_V645insIH;phase=0;source=CCDS
 ACIN1:c.1932_1933insATTCAC	CCDS55905 (protein_coding)	ACIN1	-
    chr14:g.23548785_23548786insGTGAAT/c.1932_1933insATTCAC/p.R644_S645insIH	inside_[cds_in_exon_6]
    CSQN=InFrameInsertion;left_align_gDNA=g.23548785_23548786insGTGAAT;unalign_gD
-   NA=g.23548785_23548786insGTGAAT;insertion_gDNA=GTGAAT;left_align_cDNA=c.1932_
-   1933insATTCAC;unalign_cDNA=c.1932_1933insATTCAC;insertion_cDNA=ATTCAC;left_al
-   ign_protein=p.R644_S645insIH;unalign_protein=p.R644_S645insIH;phase=0;source=
-   CCDS
+   NA=g.23548785_23548786insGTGAAT;left_align_cDNA=c.1932_1933insATTCAC;unalign_
+   cDNA=c.1932_1933insATTCAC;left_align_protein=p.R644_S645insIH;unalign_protein
+   =p.R644_S645insIH;phase=0;source=CCDS
 ```
 `Phase = 0,1,2` indicates whether the insertion happen after the 3rd, 1st or 2nd base of a codon, respectively. An insertion *in phase* refers to one with `Phase=0`.
 
@@ -78,24 +75,21 @@ $ transvar canno --ccds -i 'ACIN1:c.1930_1931insATTCAC'
 ACIN1:c.1930_1931insATTCAC	CCDS9587 (protein_coding)	ACIN1	-
    chr14:g.23548792_23548793insTGTGAA/c.1930_1931insATTCAC/p.S643_R644insHS	inside_[cds_in_exon_6]
    CSQN=InFrameInsertion;left_align_gDNA=g.23548787_23548788insGTGAAT;unalign_gD
-   NA=g.23548787_23548788insGTGAAT;insertion_gDNA=TGTGAA;left_align_cDNA=c.1925_
-   1926insTTCACA;unalign_cDNA=c.1930_1931insATTCAC;insertion_cDNA=ATTCAC;left_al
-   ign_protein=p.R642_S643insSH;unalign_protein=p.S643_R644insHS;phase=1;source=
-   CCDS
+   NA=g.23548787_23548788insGTGAAT;left_align_cDNA=c.1925_1926insTTCACA;unalign_
+   cDNA=c.1930_1931insATTCAC;left_align_protein=p.R642_S643insSH;unalign_protein
+   =p.S643_R644insHS;phase=1;source=CCDS
 ACIN1:c.1930_1931insATTCAC	CCDS53889 (protein_coding)	ACIN1	-
    chr14:g.23548162_23548163insAATGTG/c.1930_1931insATTCAC/p.P643_P644insHS	inside_[cds_in_exon_6]
    CSQN=InFrameInsertion;left_align_gDNA=g.23548159_23548160insGTGAAT;unalign_gD
-   NA=g.23548159_23548160insGTGAAT;insertion_gDNA=AATGTG;left_align_cDNA=c.1927_
-   1928insCACATT;unalign_cDNA=c.1930_1931insATTCAC;insertion_cDNA=ATTCAC;left_al
-   ign_protein=p.P643_P644insHS;unalign_protein=p.P643_P644insHS;phase=1;source=
-   CCDS
+   NA=g.23548159_23548160insGTGAAT;left_align_cDNA=c.1927_1928insCACATT;unalign_
+   cDNA=c.1930_1931insATTCAC;left_align_protein=p.P643_P644insHS;unalign_protein
+   =p.P643_P644insHS;phase=1;source=CCDS
 ACIN1:c.1930_1931insATTCAC	CCDS55905 (protein_coding)	ACIN1	-
    chr14:g.23548792_23548793insTGTGAA/c.1930_1931insATTCAC/p.S643_R644insHS	inside_[cds_in_exon_6]
    CSQN=InFrameInsertion;left_align_gDNA=g.23548787_23548788insGTGAAT;unalign_gD
-   NA=g.23548787_23548788insGTGAAT;insertion_gDNA=TGTGAA;left_align_cDNA=c.1925_
-   1926insTTCACA;unalign_cDNA=c.1930_1931insATTCAC;insertion_cDNA=ATTCAC;left_al
-   ign_protein=p.R642_S643insSH;unalign_protein=p.S643_R644insHS;phase=1;source=
-   CCDS
+   NA=g.23548787_23548788insGTGAAT;left_align_cDNA=c.1925_1926insTTCACA;unalign_
+   cDNA=c.1930_1931insATTCAC;left_align_protein=p.R642_S643insSH;unalign_protein
+   =p.S643_R644insHS;phase=1;source=CCDS
 ```
 Reverse annotation can result in different identifiers after left/right alignments, e.g., 
 ```bash
@@ -106,10 +100,9 @@ results in
 AATK:c.3976_3977insCGCCCA	CCDS45807 (protein_coding)	AATK	-
    chr17:g.79093282_79093287dupTGGGCG/c.3988_3993dupACGCCC/p.T1330_P1331dupTP	inside_[cds_in_exon_13]
    CSQN=InFrameInsertion;left_align_gDNA=g.79093270_79093271insGGGCGT;unalign_gD
-   NA=g.79093282_79093287dupTGGGCG;insertion_gDNA=TGGGCG;left_align_cDNA=c.3976_
-   3977insCGCCCA;unalign_cDNA=c.3976_3977insCGCCCA;insertion_cDNA=ACGCCC;left_al
-   ign_protein=p.A1326_P1327insPT;unalign_protein=p.A1326_P1327insPT;phase=1;sou
-   rce=CCDS
+   NA=g.79093282_79093287dupTGGGCG;left_align_cDNA=c.3976_3977insCGCCCA;unalign_
+   cDNA=c.3976_3977insCGCCCA;left_align_protein=p.A1326_P1327insPT;unalign_prote
+   in=p.A1326_P1327insPT;phase=1;source=CCDS
 ```
 Note how insertion switch to duplication when 5'flanking is identical. This conforms to HGVS recommendation to replace insertion notation with duplication when possible.
 
@@ -122,13 +115,13 @@ results in
 AAAS:c.1225_1226insG	CCDS8856 (protein_coding)	AAAS	-
    chr12:g.53702093dupC/c.1225dupG/p.E409Gfs*17	inside_[cds_in_exon_13]
    CSQN=Frameshift;left_align_gDNA=g.53702089_53702090insC;unalign_gDNA=g.537020
-   89_53702090insC;insertion_gDNA=C;left_align_cDNA=c.1221_1222insG;unalign_cDNA
-   =c.1225dupG;insertion_cDNA=G;source=CCDS
+   89_53702090insC;left_align_cDNA=c.1221_1222insG;unalign_cDNA=c.1225dupG;sourc
+   e=CCDS
 AAAS:c.1225_1226insG	CCDS53797 (protein_coding)	AAAS	-
    chr12:g.53701842_53701843insC/c.1225_1226insG/p.L409Rfs*54	inside_[cds_in_exon_13]
    CSQN=Frameshift;left_align_gDNA=g.53701842_53701843insC;unalign_gDNA=g.537018
-   42_53701843insC;insertion_gDNA=C;left_align_cDNA=c.1225_1226insG;unalign_cDNA
-   =c.1225_1226insG;insertion_cDNA=G;source=CCDS
+   42_53701843insC;left_align_cDNA=c.1225_1226insG;unalign_cDNA=c.1225_1226insG;
+   source=CCDS
 ```
 
 Example: to annotate an **intronic insertion**,
@@ -140,8 +133,8 @@ outputs
 ADAM33:c.991-3_991-2insC	CCDS13058 (protein_coding)	ADAM33	-
    chr20:g.3654151dupG/c.991-3dupC/.	inside_[intron_between_exon_10_and_11]
    CSQN=IntronicInsertion;left_align_gDNA=g.3654145_3654146insG;unalign_gDNA=g.3
-   654145_3654146insG;insertion_gDNA=G;left_align_cDNA=c.991-9_991-8insC;unalign
-   _cDNA=c.991-3dupC;insertion_cDNA=C;source=CCDS
+   654145_3654146insG;left_align_cDNA=c.991-9_991-8insC;unalign_cDNA=c.991-3dupC
+   ;source=CCDS
 ```
 In the case of intronic insertions, amino acid identifier is not applicable, represented in a `.`. But cDNA and gDNA identifier are right-aligned according to their natural order, respecting HGVS nomenclature.
 
@@ -154,9 +147,8 @@ results in
 ADAM33:c.991_992insC	CCDS13058 (protein_coding)	ADAM33	-
    chr20:g.3654142_3654143insG/c.991_992insC/.	inside_[cds_in_exon_11]
    CSQN=SpliceAcceptorInsertion;left_align_gDNA=g.3654142_3654143insG;unalign_gD
-   NA=g.3654142_3654143insG;insertion_gDNA=G;left_align_cDNA=c.991_992insC;unali
-   gn_cDNA=c.991_992insC;insertion_cDNA=C;C2=acceptor_splice_site_on_exon_11_at_
-   chr20:3654144_affected;source=CCDS
+   NA=g.3654142_3654143insG;left_align_cDNA=c.991_992insC;unalign_cDNA=c.991_992
+   insC;C2=acceptor_splice_site_on_exon_11_at_chr20:3654144_affected;source=CCDS
 ```
 
 ## cDNA level deletion
@@ -276,10 +268,9 @@ $ transvar canno --ccds -i 'CHD7:c.1669_1674dup'
 CHD7:c.1669_1674dup	CCDS47865 (protein_coding)	CHD7	+
    chr8:g.61693564_61693569dupCCCGTC/c.1669_1674dup/p.P558_S559dupPS	inside_[cds_in_exon_2]
    CSQN=InFrameInsertion;left_align_gDNA=g.61693561_61693562insTCCCCG;unalign_gD
-   NA=g.61693562_61693567dupTCCCCG;insertion_gDNA=CCCGTC;left_align_cDNA=c.1668_
-   1669insTCCCCG;unalign_cDNA=c.1669_1674dupTCCCCG;insertion_cDNA=CCCGTC;left_al
-   ign_protein=p.H556_S557insSP;unalign_protein=p.S557_P558dupSP;phase=0;source=
-   CCDS
+   NA=g.61693562_61693567dupTCCCCG;left_align_cDNA=c.1668_1669insTCCCCG;unalign_
+   cDNA=c.1669_1674dupTCCCCG;left_align_protein=p.H556_S557insSP;unalign_protein
+   =p.S557_P558dupSP;phase=0;source=CCDS
 ```
 
 Example: a duplication on the nucleotide level may lead to frame-shift or block substitution on the amino acid level,
@@ -290,8 +281,8 @@ $ transvar canno --ccds -i 'CHD7:c.1668_1669dup'
 CHD7:c.1668_1669dup	CCDS47865 (protein_coding)	CHD7	+
    chr8:g.61693561_61693562dupTT/c.1668_1669dup/p.S557Ffs*8	inside_[cds_in_exon_2]
    CSQN=Frameshift;left_align_gDNA=g.61693560_61693561insTT;unalign_gDNA=g.61693
-   561_61693562dupTT;insertion_gDNA=TT;left_align_cDNA=c.1667_1668insTT;unalign_
-   cDNA=c.1668_1669dupTT;insertion_cDNA=TT;source=CCDS
+   561_61693562dupTT;left_align_cDNA=c.1667_1668insTT;unalign_cDNA=c.1668_1669du
+   pTT;source=CCDS
 ```
 
 Example: to annotate a duplication in intronic region,
@@ -302,6 +293,6 @@ $ transvar canno --ccds -i 'CHD7:c.1666-5_1666-3dup'
 CHD7:c.1666-5_1666-3dup	CCDS47865 (protein_coding)	CHD7	+
    chr8:g.61693554_61693556dupCTC/c.1666-5_1666-3dup/.	inside_[intron_between_exon_1_and_2]
    CSQN=IntronicInsertion;left_align_gDNA=g.61693553_61693554insCTC;unalign_gDNA
-   =g.61693554_61693556dupCTC;insertion_gDNA=CTC;left_align_cDNA=c.1666-6_1666-5
-   insCTC;unalign_cDNA=c.1666-5_1666-3dupCTC;insertion_cDNA=CTC;source=CCDS
+   =g.61693554_61693556dupCTC;left_align_cDNA=c.1666-6_1666-5insCTC;unalign_cDNA
+   =c.1666-5_1666-3dupCTC;source=CCDS
 ```

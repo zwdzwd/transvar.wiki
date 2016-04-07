@@ -1,3 +1,13 @@
+## Install using pip
+
+```bash
+sudo pip install transvar
+```
+or locally
+```
+pip install --user transvar
+```
+
 ## Download the program
 
 Latest release is available [here](https://github.com/zwdzwd/transvar/releases/latest)
@@ -12,7 +22,7 @@ For all previous versions, see [here](https://github.com/zwdzwd/transvar/release
 
 The only requirement for building TransVar are Python 2.7 and a reasonably modern C compiler such as gcc.
 
-## Install
+## Install from source
 
 ### Local install
 ```bash

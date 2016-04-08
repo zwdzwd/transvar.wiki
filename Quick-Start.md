@@ -1,4 +1,5 @@
-Here we show how one can use TransVar on human hg19 (GRCh37).
+
+Here we show how one can use TransVar on human hg19 (GRCh37). 
 ```bash
 # set up databases
 transvar config --download_anno --refversion hg19
@@ -37,3 +38,4 @@ NM_006218.2:p.E545K	NM_006218 (protein_coding)	PIK3CA	+
    ants=chr3:g.178936091_178936093delGAGinsAAA;dbsnp=rs104886003(chr3:178936091G
    >A);source=UCSCRefGene
 ```
+

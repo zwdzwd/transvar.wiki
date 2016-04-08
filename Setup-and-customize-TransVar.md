@@ -1,3 +1,19 @@
+## Use environment variable to direct download and configuration
+
+### TRANSVAR_CFG
+
+store the path to transvar.cfg
+```bash
+export TRANSVAR_CFG=path_to_transvar.cfg
+```
+
+### TRANSVAR_DOWNLOAD_DIR
+
+store the path to the directory where auto-download of annotation and reference go
+```bash
+export TRANSVAR_DOWNLOAD_DIR=path_to_transvar_download_directory
+```
+
 ## Install and specify reference genome assembly
 
 For some genome assembly (currently hg18, hg19, hg38, mm9 and mm10) we provide download via `transvar config --download_ref --refversion [reference name]`. See `transvar config -h` for all choices of `[reference name]`).

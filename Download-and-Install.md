@@ -4,8 +4,13 @@
 sudo pip install transvar
 ```
 or locally
-```
+```bash
 pip install --user transvar
+```
+
+to upgrade from a previous version
+```bash
+pip install -U transvar
 ```
 
 ## Download the program

@@ -13,6 +13,11 @@ version="2.5.2.20190401"
 # modify ../transvar/version.py
 # modify ../docker/Dockerfile
 
+git tag -a v$version -m "Version $version"
+git push
+git push --tags
+
+cd ..
 python setup.py sdist
 twine upload --repository-url https://upload.pypi.org/legacy/ dist/TransVar-TRANSVARVERSION.tar.gz
 ```

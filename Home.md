@@ -14,6 +14,7 @@ version="2.5.2.20190401"
 # modify ../transvar/version.py
 # modify ../docker/Dockerfile
 
+git commit -am "message"
 git tag -a v$version -m "Version $version"
 git push
 git push --tags

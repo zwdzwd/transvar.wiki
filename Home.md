@@ -22,7 +22,8 @@ git push --tags
 cd ..
 python setup.py sdist
 twine upload --repository-url https://upload.pypi.org/legacy/ dist/TransVar-TRANSVARVERSION.tar.gz
+
+# Go to https://cloud.docker.com/repository/docker/zhouwanding/transvar/builds
+trigger latest branch build
 ```
 
-Go to https://cloud.docker.com/repository/docker/zhouwanding/transvar/builds
-trigger latest branch build

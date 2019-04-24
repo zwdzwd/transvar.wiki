@@ -8,7 +8,7 @@ python test.py ../docs/source/ outdocs
 mv outdocs/*.rst ../docs/source/
 
 ## 2. upload github
-version="2.5.2.20190401"
+version="2.5.4.20190424"
 
 # modify ../docs/source/conf.py
 # modify ../transvar/version.py
@@ -25,5 +25,7 @@ twine upload --repository-url https://upload.pypi.org/legacy/ dist/TransVar-TRAN
 
 # Go to https://cloud.docker.com/repository/docker/zhouwanding/transvar/builds
 # trigger latest branch build
+
+# sphinx-build -b html docs/source builddir
 ```
 

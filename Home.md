@@ -8,7 +8,7 @@ python test.py ../docs/source/ outdocs
 mv outdocs/*.rst ../docs/source/
 
 ## 2. upload github
-version="2.5.6.20190605"
+version="2.5.7.20190617"
 
 # modify ../docs/source/conf.py
 # modify ../transvar/version.py
